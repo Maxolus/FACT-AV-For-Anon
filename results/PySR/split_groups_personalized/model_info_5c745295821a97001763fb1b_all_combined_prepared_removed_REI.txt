@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T11:18:24+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.0 - cos(cos(x0**1.2574757)**2)**x0
+
+LATEX
+4.00 - \cos^{x_{0}}{\left(\cos^{2}{\left(x_{0}^{1.26} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.83$ & $1$ & $0.139$ & $0.0$ \\
+$y = 4.36 - \cos^{2}{\left(x_{0} \right)}$ & $4$ & $0.0999$ & $0.110$ \\
+$y = 4.05 - \cos^{8}{\left(x_{0} \right)}$ & $5$ & $0.0566$ & $0.568$ \\
+$y = \cos^{2}{\left(x_{0}^{1.26} \right)} + 3.08$ & $6$ & $0.00277$ & $3.02$ \\
+$y = 4.00 - \cos^{8}{\left(x_{0}^{1.85} \right)}$ & $7$ & $3.76 \cdot 10^{-5}$ & $4.30$ \\
+$y = 4.00 - \cos^{24}{\left(x_{0}^{1.85} \right)}$ & $8$ & $1.63 \cdot 10^{-9}$ & $10.0$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.00 - \cos^{x_{0}}{\left(\cos^{2}{\left(x_{0}^{1.26} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.0$ & $\infty$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

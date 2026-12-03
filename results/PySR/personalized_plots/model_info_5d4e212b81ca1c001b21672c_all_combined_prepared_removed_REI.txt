@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T12:57:39+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(x0*(-33.173435)) + 3.2164545
+
+LATEX
+\sin{\left(x_{0} \left(-33.2\right) \right)} + 3.22
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.28$ & $1$ & $0.423$ & $0.0$ \\
+$y = x_{0} \cdot 0.0429$ & $3$ & $0.386$ & $0.0456$ \\
+$y = \log{\left(x_{0} - 49.4 \right)}$ & $4$ & $0.374$ & $0.0303$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} \right)} + 25.8 \right)} \end{dmath*} \end{minipage} & $5$ & $0.372$ & $0.00710$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(x_{0} \left(-33.2\right) \right)} + 3.22 \end{dmath*} \end{minipage} & $6$ & $0.0812$ & $1.52$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\sin{\left(x_{0} \left(-33.2\right) \right)} \right)} + 3.23 \end{dmath*} \end{minipage} & $7$ & $0.0762$ & $0.0635$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\sin{\left(\tan{\left(\sin{\left(x_{0} \left(-33.2\right) \right)} \right)} \right)} \right)} + 3.23 \end{dmath*} \end{minipage} & $9$ & $0.0752$ & $0.00655$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\tanh{\left(\tan{\left(\tan{\left(\sin{\left(x_{0} \left(-33.2\right) \right)} \right)} \right)} \right)} \right)} + 3.23 \end{dmath*} \end{minipage} & $10$ & $0.0736$ & $0.0215$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T13:50:26+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.911711 - cos(x0*(-12.739163))**9
+
+LATEX
+3.91 - \cos^{9}{\left(x_{0} \left(-12.7\right) \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.95$ & $1$ & $0.147$ & $0.0$ \\
+$y = 3.94 + \frac{1}{x_{0}}$ & $4$ & $0.147$ & $6.23 \cdot 10^{-5}$ \\
+$y = 4.20 + x_{0} \left(-0.00324\right)$ & $5$ & $0.147$ & $0.00201$ \\
+$y = 3.92 - \cos^{9}{\left(x_{0} \right)}$ & $6$ & $0.0843$ & $0.557$ \\
+$y = 3.79 - \cos^{3}{\left(x_{0} \cdot 12.7 \right)}$ & $7$ & $0.0659$ & $0.246$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.91 - \cos^{9}{\left(x_{0} \left(-12.7\right) \right)} \end{dmath*} \end{minipage} & $8$ & $0.0219$ & $1.10$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(- \cos^{3}{\left(x_{0} \left(-12.7\right) \right)} - 0.0605\right)^{3} + 3.95 \end{dmath*} \end{minipage} & $10$ & $0.0185$ & $0.0853$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

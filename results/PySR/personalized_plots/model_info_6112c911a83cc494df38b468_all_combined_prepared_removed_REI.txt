@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T15:12:21+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(tan(cos(x0*42.62165)**32))**2 + 3.9984095
+
+LATEX
+\cos^{2}{\left(\tan{\left(\cos^{32}{\left(x_{0} \cdot 42.6 \right)} \right)} \right)} + 4.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.89$ & $1$ & $0.0942$ & $0.0$ \\
+$y = 4.88 + \frac{1}{x_{0}}$ & $4$ & $0.0941$ & $0.000191$ \\
+$y = \sqrt{\cos{\left(x_{0} \right)} + 23.9}$ & $5$ & $0.0862$ & $0.0878$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 17.3 \right)} + 4.14$ & $6$ & $0.0612$ & $0.342$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(x_{0} \cdot 17.3 \right)} \right)} + 4.07 \end{dmath*} \end{minipage} & $7$ & $0.00822$ & $2.01$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(\cos^{8}{\left(x_{0} \cdot 42.6 \right)} \right)} \right)} + 4.00 \end{dmath*} \end{minipage} & $9$ & $0.000187$ & $1.89$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\tan{\left(\cos^{32}{\left(x_{0} \cdot 42.6 \right)} \right)} \right)} + 4.00 \end{dmath*} \end{minipage} & $10$ & $2.30 \cdot 10^{-6}$ & $4.40$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

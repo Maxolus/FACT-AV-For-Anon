@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T03:53:03+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(1/sin((cos(x0)**2)**(-0.39729142))) - 1*(-4.112067)
+
+LATEX
+\sin{\left(\frac{1}{\sin{\left(\left(\cos^{2}{\left(x_{0} \right)}\right)^{-0.397} \right)}} \right)} - -4.11
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.82$ & $1$ & $0.295$ & $0.0$ \\
+$y = \cos^{2}{\left(x_{0} \right)} - -4.35$ & $4$ & $0.269$ & $0.0313$ \\
+$y = \sqrt{\cos^{2}{\left(x_{0} \right)}} + 4.21$ & $5$ & $0.245$ & $0.0939$ \\
+$y = \cos^{2}{\left(x_{0}^{1.95} \right)} + 4.20$ & $6$ & $0.177$ & $0.325$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{0.306}{\cos^{2}{\left(x_{0} \right)}} \right)} - -4.46 \end{dmath*} \end{minipage} & $7$ & $0.0735$ & $0.878$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\cos^{2}{\left(x_{0}^{2.03} \right)}} \right)} - -4.15 \end{dmath*} \end{minipage} & $8$ & $0.0190$ & $1.35$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\sin{\left(\left(\cos^{2}{\left(x_{0} \right)}\right)^{-0.397} \right)}} \right)} - -4.11 \end{dmath*} \end{minipage} & $9$ & $0.00565$ & $1.21$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\sin{\left(\tanh^{-0.397}{\left(\cos^{2}{\left(x_{0} \right)} \right)} \right)}} \right)} - -4.13 \end{dmath*} \end{minipage} & $10$ & $0.00528$ & $0.0679$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

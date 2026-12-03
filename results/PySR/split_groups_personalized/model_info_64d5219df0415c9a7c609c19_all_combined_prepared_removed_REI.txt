@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T13:41:26+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+tan(cos(x0**2/0.629826)**2) + 3.549343
+
+LATEX
+\tan{\left(\cos^{2}{\left(\frac{x_{0}^{2}}{0.630} \right)} \right)} + 3.55
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.11$ & $1$ & $0.305$ & $0.0$ \\
+$y = 4.09 + \frac{1}{x_{0}}$ & $4$ & $0.305$ & $9.27 \cdot 10^{-6}$ \\
+$y = \cos^{2}{\left(x_{0}^{2} \right)} + 3.62$ & $5$ & $0.295$ & $0.0338$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 13.1 \right)} + 3.55$ & $6$ & $0.137$ & $0.767$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}^{2}}{0.630} \right)} + 3.67 \end{dmath*} \end{minipage} & $7$ & $0.0941$ & $0.373$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\cos^{2}{\left(\frac{x_{0}^{2}}{0.630} \right)} \right)} + 3.55 \end{dmath*} \end{minipage} & $8$ & $0.0726$ & $0.260$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left|{\tan{\left(\cos{\left(\frac{x_{0}^{2}}{0.630} \right)} \right)}}\right| + 3.34 \end{dmath*} \end{minipage} & $9$ & $0.0627$ & $0.146$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,37 @@
+PROVENANCE
+generated_utc: 2026-09-03T18:59:59+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+5.0 - (cos(x0**2)**8)**78.25746
+
+LATEX
+5.00 - \left(\cos^{8}{\left(x_{0}^{2} \right)}\right)^{78.3}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.97$ & $1$ & $0.0119$ & $0.0$ \\
+$y = \log{\left(x_{0} + 68.3 \right)}$ & $4$ & $0.0111$ & $0.0219$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.05 - \sin{\left(\log{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.0110$ & $0.0109$ \\
+$y = 4.97 - \sin{\left(x_{0} \right)} 0.0446$ & $6$ & $0.0108$ & $0.0203$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \left(\cos^{2}{\left(x_{0}^{2} \right)}\right)^{313.} \end{dmath*} \end{minipage} & $7$ & $7.90 \cdot 10^{-12}$ & $21.0$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \left(\cos^{8}{\left(x_{0}^{2} \right)}\right)^{78.3} \end{dmath*} \end{minipage} & $8$ & $0.0$ & $\infty$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

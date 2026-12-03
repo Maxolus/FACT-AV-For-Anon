@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T01:54:02+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+log(55.510983 - sqrt(exp(tan(x0**2))))
+
+LATEX
+\log{\left(55.5 - \sqrt{e^{\tan{\left(x_{0}^{2} \right)}}} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.95$ & $1$ & $0.0475$ & $0.0$ \\
+$y = \log{\left(129. - x_{0} \right)}$ & $4$ & $0.0418$ & $0.0427$ \\
+$y = 5.01 + x_{0} \left(-0.0138\right)$ & $5$ & $0.0416$ & $0.00422$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(50.5 - \tan{\left(x_{0}^{2} \right)} \right)} \end{dmath*} \end{minipage} & $6$ & $0.0370$ & $0.117$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} + 1.26 \right)} + 55.0 \right)} \end{dmath*} \end{minipage} & $7$ & $0.00216$ & $2.84$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(55.2 - \sqrt{e^{\tan{\left(x_{0}^{2} \right)}}} \right)} \end{dmath*} \end{minipage} & $8$ & $0.000231$ & $2.24$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(55.5 - \sqrt{e^{\tan{\left(x_{0}^{2} \right)}}} \right)} \end{dmath*} \end{minipage} & $9$ & $0.000124$ & $0.622$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T03:39:03+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.007718 - cos(x0/0.15175147)**12
+
+LATEX
+4.01 - \cos^{12}{\left(\frac{x_{0}}{0.152} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.80$ & $1$ & $0.160$ & $0.0$ \\
+$y = 8.14 - \log{\left(x_{0} \right)}$ & $4$ & $0.155$ & $0.0103$ \\
+$y = 2.76 - - \frac{79.1}{x_{0}}$ & $5$ & $0.154$ & $0.00535$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}}{-4.52} \right)} - -3.23 \end{dmath*} \end{minipage} & $6$ & $0.0864$ & $0.580$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.05 - \cos^{8}{\left(\frac{x_{0}}{-0.152} \right)} \end{dmath*} \end{minipage} & $7$ & $0.0332$ & $0.956$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.01 - \cos^{12}{\left(\frac{x_{0}}{0.152} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0258$ & $0.252$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\sin{\left(\frac{1}{\cos^{2}{\left(\frac{x_{0}}{-4.52} \right)}} \right)} \right)} - -3.27 \end{dmath*} \end{minipage} & $9$ & $0.0231$ & $0.111$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.04 - \left(\cos{\left(\frac{x_{0}}{-0.152} \right)} + 0.0160\right)^{12} \end{dmath*} \end{minipage} & $10$ & $0.0209$ & $0.0995$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

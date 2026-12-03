@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T15:55:26+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+5.0004 - cos(x0/0.6253654)**128
+
+LATEX
+5.00 - \cos^{128}{\left(\frac{x_{0}}{0.625} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.97$ & $1$ & $0.0131$ & $0.0$ \\
+$y = 4.96 + \frac{1}{x_{0}}$ & $4$ & $0.0131$ & $0.00143$ \\
+$y = 5.36 + x_{0} \left(-0.00511\right)$ & $5$ & $0.0123$ & $0.0632$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.97 + \sin{\left(x_{0} \right)} \left(-0.0401\right) \end{dmath*} \end{minipage} & $6$ & $0.0122$ & $0.00178$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.96 + \sin{\left(\tan{\left(x_{0} \right)} \right)} \left(-0.0653\right) \end{dmath*} \end{minipage} & $7$ & $0.0111$ & $0.102$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \cos^{32}{\left(\frac{x_{0}}{0.642} \right)} \end{dmath*} \end{minipage} & $8$ & $1.22 \cdot 10^{-5}$ & $6.81$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \cos^{128}{\left(\frac{x_{0}}{0.625} \right)} \end{dmath*} \end{minipage} & $9$ & $1.49 \cdot 10^{-7}$ & $4.41$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

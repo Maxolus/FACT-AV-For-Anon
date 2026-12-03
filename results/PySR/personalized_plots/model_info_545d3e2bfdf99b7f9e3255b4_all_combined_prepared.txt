@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T21:27:45+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+log(tan(tan(x0 + 59.835358)) + 143.63406)
+
+LATEX
+\log{\left(\tan{\left(\tan{\left(x_{0} + 59.8 \right)} \right)} + 144. \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.80$ & $1$ & $0.260$ & $0.0$ \\
+$y = \log{\left(x_{0} + 45.0 \right)}$ & $4$ & $0.258$ & $0.00191$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.65 - \cos{\left(\cos^{2}{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.240$ & $0.0745$ \\
+$y = 4.77 - \sin{\left(x_{0} \right)} 0.347$ & $6$ & $0.193$ & $0.216$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} - 0.416 \right)} + 138. \right)} \end{dmath*} \end{minipage} & $7$ & $0.0474$ & $1.41$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(\tan{\left(x_{0} + 59.8 \right)} \right)} + 144. \right)} \end{dmath*} \end{minipage} & $8$ & $0.0177$ & $0.983$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(\tan{\left(x_{0} + 123. \right)} \right)} + 122. \right)}^{1.02} \end{dmath*} \end{minipage} & $10$ & $0.0154$ & $0.0717$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T23:57:52+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sqrt(x0 - 63.600918) - sin(tan(x0 + 0.04033612))
+
+LATEX
+\sqrt{x_{0} - 63.6} - \sin{\left(\tan{\left(x_{0} + 0.0403 \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.55$ & $1$ & $0.723$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $0.400$ & $0.296$ \\
+$y = \sqrt{x_{0} - 63.2}$ & $4$ & $0.291$ & $0.319$ \\
+$y = \left(x_{0} - 61.8\right)^{0.477}$ & $5$ & $0.275$ & $0.0554$ \\
+$y = \log{\left(x_{0} - 61.2 \right)}^{1.29}$ & $6$ & $0.272$ & $0.0118$ \\
+$y = \tan{\left(0.219 \sqrt{x_{0}} \right)} + 6.47$ & $7$ & $0.271$ & $0.00104$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sqrt{x_{0} - \sin{\left(\tan{\left(x_{0} \right)} \right)} - 63.4} \end{dmath*} \end{minipage} & $8$ & $0.229$ & $0.170$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\sqrt{x_{0} - \sin{\left(\tan{\left(x_{0} \right)} \right)}} \right)} + 4.51 \end{dmath*} \end{minipage} & $9$ & $0.204$ & $0.117$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sqrt{x_{0} - 63.6} - \sin{\left(\tan{\left(x_{0} + 0.0403 \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.152$ & $0.293$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

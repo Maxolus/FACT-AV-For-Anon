@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T16:14:42+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.559305 - tan(sin((x0 - 1*10.505993)**3))
+
+LATEX
+3.56 - \tan{\left(\sin{\left(\left(x_{0} - 10.5\right)^{3} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.97$ & $1$ & $1.85$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $1.60$ & $0.0727$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.70 - \sin{\left(\tan{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $1.34$ & $0.0878$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.00 - \sin{\left(x_{0} \left(-34.0\right) \right)} \end{dmath*} \end{minipage} & $6$ & $1.12$ & $0.177$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.64 - \sin{\left(\left(x_{0} - 10.5\right)^{3} \right)} \end{dmath*} \end{minipage} & $7$ & $0.600$ & $0.626$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.56 - \tan{\left(\sin{\left(\left(x_{0} - 10.5\right)^{3} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.370$ & $0.483$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.50 - \tan{\left(\tan{\left(\sin{\left(\sin{\left(\left(x_{0} - 10.5\right)^{3} \right)} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.316$ & $0.0791$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T12:05:40+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.9186661 - cos(x0/0.27665877)**24
+
+LATEX
+3.92 - \cos^{24}{\left(\frac{x_{0}}{0.277} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.65$ & $1$ & $0.228$ & $0.0$ \\
+$y = 4.05 - \cos^{2}{\left(x_{0} \right)}$ & $4$ & $0.172$ & $0.0953$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos{\left(x_{0} \right)} \right)} + 2.96 \end{dmath*} \end{minipage} & $5$ & $0.162$ & $0.0572$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.10 - \cos^{2}{\left(\log{\left(x_{0} \right)}^{4} \right)} \end{dmath*} \end{minipage} & $6$ & $0.0814$ & $0.688$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.02 - \cos^{8}{\left(\frac{x_{0}}{0.277} \right)} \end{dmath*} \end{minipage} & $7$ & $0.0509$ & $0.470$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.92 - \cos^{24}{\left(\frac{x_{0}}{0.277} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0319$ & $0.466$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.92 - \left(\cos^{6}{\left(\frac{x_{0}}{0.277} \right)}\right)^{3.92} \end{dmath*} \end{minipage} & $9$ & $0.0319$ & $0.00184$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.92 - 1.06 \cos^{24}{\left(\frac{x_{0}}{0.277} \right)} \end{dmath*} \end{minipage} & $10$ & $0.0310$ & $0.0266$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

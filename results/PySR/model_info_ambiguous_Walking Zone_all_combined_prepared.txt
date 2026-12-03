@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-02T18:11:53+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 300
+maxsize: 10
+reproducible: yes
+SYMPY
+(x0 + tan(cos(x0)**(-2)))**0.33459008
+
+LATEX
+\left(x_{0} + \tan{\left(\frac{1}{\cos^{2}{\left(x_{0} \right)}} \right)}\right)^{0.335}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.27$ & $1$ & $0.618$ & $0.0$ \\
+$y = x_{0}^{0.334}$ & $3$ & $0.615$ & $0.00275$ \\
+$y = \log{\left(x_{0} \right)}^{0.989}$ & $4$ & $0.613$ & $0.00203$ \\
+$y = x_{0}^{0.279} + 0.910$ & $5$ & $0.613$ & $1.19 \cdot 10^{-5}$ \\
+$y = 4.28 - \cos{\left(x_{0} \right)} 0.105$ & $6$ & $0.613$ & $0.000194$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(x_{0} + \tan{\left(0.806 x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $7$ & $0.612$ & $0.00193$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(\frac{1}{\cos^{2}{\left(x_{0} \right)}} \right)}\right)^{0.335} \end{dmath*} \end{minipage} & $8$ & $0.609$ & $0.00542$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = x_{0}^{0.333} + \cos{\left(x_{0}^{3} \right)} 0.130 \end{dmath*} \end{minipage} & $9$ & $0.606$ & $0.00433$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = x_{0}^{0.333} + \tanh{\left(\cos{\left(x_{0}^{3} \right)} \right)} 0.164 \end{dmath*} \end{minipage} & $10$ & $0.606$ & $0.000296$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

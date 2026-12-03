@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T23:39:54+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.3788447 - cos(x0*1.3032609)**2
+
+LATEX
+4.38 - \cos^{2}{\left(x_{0} \cdot 1.30 \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.90$ & $1$ & $0.365$ & $0.0$ \\
+$y = x_{0}^{0.314}$ & $3$ & $0.346$ & $0.0262$ \\
+$y = \log{\left(x_{0} - 27.2 \right)}$ & $4$ & $0.343$ & $0.00988$ \\
+$y = 4.37 - \cos^{2}{\left(x_{0}^{4} \right)}$ & $5$ & $0.256$ & $0.292$ \\
+$y = 4.38 - \cos^{2}{\left(x_{0} \cdot 1.30 \right)}$ & $6$ & $0.181$ & $0.345$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.50 - \tan{\left(\cos^{2}{\left(x_{0} \cdot 1.30 \right)} \right)} \end{dmath*} \end{minipage} & $7$ & $0.163$ & $0.109$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.53 - \left|{\sin{\left(x_{0}^{4} \right)} - -0.252}\right| \end{dmath*} \end{minipage} & $8$ & $0.154$ & $0.0564$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.52 - \cos^{2}{\left(\tan{\left(0.819 - \sin{\left(x_{0}^{4} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.135$ & $0.127$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

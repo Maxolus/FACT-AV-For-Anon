@@ -1,4 +1,11 @@
--r requirements/optional.txt
--r requirements/runtime.txt
--r requirements/tests.txt
--r requirements/multimodal.txt
+# Standalone MMSegmentation 1.2.2 runtime dependencies
+# Note: install mmengine and mmcv via openmim (`mim install mmengine "mmcv==2.1.0"`).
+numpy==1.26.4
+matplotlib>=3.7,<4.0
+opencv-python>=4.8.0
+prettytable>=3.6.0
+scipy>=1.10.0
+ftfy==6.2.3
+mmengine>=0.7.4,<1.0.0
+mmcv==2.1.0
+mmsegmentation==1.2.2

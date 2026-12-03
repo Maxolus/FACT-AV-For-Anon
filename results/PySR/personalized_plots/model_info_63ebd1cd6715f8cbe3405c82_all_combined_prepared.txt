@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T20:39:29+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(log(cos(cos(24.72984*x0)**2)**2)**3) + 4.0007777
+
+LATEX
+\cos{\left(\log{\left(\cos^{2}{\left(\cos^{2}{\left(24.7 x_{0} \right)} \right)} \right)}^{3} \right)} + 4.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.92$ & $1$ & $0.0569$ & $0.0$ \\
+$y = 9.26 - \log{\left(x_{0} \right)}$ & $4$ & $0.0540$ & $0.0173$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\log{\left(x_{0} \right)} \right)} + 4.79 \end{dmath*} \end{minipage} & $5$ & $0.0536$ & $0.00637$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 24.8 \right)} + 4.28$ & $6$ & $0.0451$ & $0.174$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left|{\sin{\left(x_{0} \cdot 24.7 \right)}}\right| + 4.16 \end{dmath*} \end{minipage} & $7$ & $0.0170$ & $0.976$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{6}{\left(x_{0} \cdot 24.7 \right)} \right)} + 3.99 \end{dmath*} \end{minipage} & $8$ & $0.00609$ & $1.03$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\tan{\left(\cos^{8}{\left(x_{0} \cdot 24.7 \right)} \right)} \right)} + 4.00 \end{dmath*} \end{minipage} & $9$ & $0.000494$ & $2.51$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\log{\left(\cos^{2}{\left(\cos^{2}{\left(24.7 x_{0} \right)} \right)} \right)}^{3} \right)} + 4.00 \end{dmath*} \end{minipage} & $10$ & $5.33 \cdot 10^{-5}$ & $2.23$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

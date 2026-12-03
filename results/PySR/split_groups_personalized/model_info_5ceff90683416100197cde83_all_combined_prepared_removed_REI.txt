@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T10:06:40+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+2.628739 + tan(x0 - 1*0.06831359)*(-0.055051874)
+
+LATEX
+2.63 + \tan{\left(x_{0} - 0.0683 \right)} \left(-0.0551\right)
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 2.64$ & $1$ & $0.141$ & $0.0$ \\
+$y = e^{x_{0}^{-0.00724}}$ & $4$ & $0.140$ & $0.000313$ \\
+$y = \sqrt{\sin{\left(x_{0} \right)} + 7.05}$ & $5$ & $0.109$ & $0.252$ \\
+$y = e^{e^{\frac{\tan{\left(x_{0} \right)}}{-71.1}}}$ & $6$ & $0.0642$ & $0.530$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\frac{\tan{\left(x_{0} \right)}}{-12.9} \right)} + 2.68 \end{dmath*} \end{minipage} & $7$ & $0.0348$ & $0.612$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 2.63 + \tan{\left(x_{0} - 0.0683 \right)} \left(-0.0551\right) \end{dmath*} \end{minipage} & $8$ & $0.0270$ & $0.256$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh^{3}{\left(\frac{\tan{\left(x_{0} - 0.131 \right)}}{-5.41} \right)} + 2.58 \end{dmath*} \end{minipage} & $10$ & $0.0204$ & $0.139$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

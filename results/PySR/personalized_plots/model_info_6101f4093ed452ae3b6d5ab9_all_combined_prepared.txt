@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T00:02:22+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(sin(sin(tan(tan(x0)**3))**9))**(-2)
+
+LATEX
+\frac{1}{\cos^{2}{\left(\sin{\left(\sin^{9}{\left(\tan{\left(\tan^{3}{\left(x_{0} \right)} \right)} \right)} \right)} \right)}}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 1.13$ & $1$ & $0.0969$ & $0.0$ \\
+$y = \frac{85.7}{x_{0}}$ & $3$ & $0.0926$ & $0.0223$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(x_{0} \right)}\right)^{-0.0581} \end{dmath*} \end{minipage} & $4$ & $0.0830$ & $0.110$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\tan{\left(x_{0} \right)} \right)}\right)^{-0.115} \end{dmath*} \end{minipage} & $5$ & $0.0681$ & $0.198$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\frac{x_{0}}{0.0430} \right)}\right)^{-0.0581} \end{dmath*} \end{minipage} & $6$ & $0.0106$ & $1.86$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\frac{x_{0}}{0.0430} + 0.0556 \right)}\right)^{-0.0557} \end{dmath*} \end{minipage} & $8$ & $0.00990$ & $0.0362$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \frac{1}{\cos^{2}{\left(\sin{\left(\sin^{9}{\left(\tan{\left(\tan^{3}{\left(x_{0} \right)} \right)} \right)} \right)} \right)}} \end{dmath*} \end{minipage} & $10$ & $0.00446$ & $0.399$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

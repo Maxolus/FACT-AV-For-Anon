@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T03:34:20+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(1/sqrt(Abs(sin(0.24652272*x0)))) + 3.0828032
+
+LATEX
+\sin{\left(\frac{1}{\sqrt{\left|{\sin{\left(0.247 x_{0} \right)}}\right|}} \right)} + 3.08
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.87$ & $1$ & $0.206$ & $0.0$ \\
+$y = 3.88 - \frac{1}{x_{0}}$ & $4$ & $0.206$ & $7.11 \cdot 10^{-7}$ \\
+$y = x_{0} \cdot 0.00186 + 3.73$ & $5$ & $0.206$ & $0.000522$ \\
+$y = 3.85 - \sin{\left(x_{0} \right)} 0.203$ & $6$ & $0.182$ & $0.123$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left|{\cos{\left(x_{0} \cdot 2.77 \cdot 10^{4} \right)}}\right| + 3.10 \end{dmath*} \end{minipage} & $7$ & $0.103$ & $0.569$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.97 + \frac{\tan{\left(x_{0}^{0.696} \right)}}{x_{0}} \end{dmath*} \end{minipage} & $8$ & $0.00914$ & $2.42$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\sqrt{\left|{\sin{\left(0.247 x_{0} \right)}}\right|}} \right)} + 3.08 \end{dmath*} \end{minipage} & $10$ & $0.00479$ & $0.323$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

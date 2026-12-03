@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-02T20:04:08+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 300
+maxsize: 10
+reproducible: yes
+SYMPY
+tan(tan(x0**2))/(-30.216146) + 3.909927
+
+LATEX
+\frac{\tan{\left(\tan{\left(x_{0}^{2} \right)} \right)}}{-30.2} + 3.91
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.90$ & $1$ & $1.18$ & $0.0$ \\
+$y = \log{\left(x_{0} \right)}^{0.927}$ & $4$ & $1.18$ & $0.000129$ \\
+$y = 4.37 - \frac{36.0}{x_{0}}$ & $5$ & $1.18$ & $0.000588$ \\
+$y = \tan{\left(x_{0} \right)} 0.00397 + 3.89$ & $6$ & $1.18$ & $0.000709$ \\
+$y = \frac{\tan{\left(x_{0}^{3} \right)}}{58.0} + 3.87$ & $7$ & $1.18$ & $0.00162$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \frac{\tan{\left(\tan{\left(x_{0}^{2} \right)} \right)}}{-30.2} + 3.91 \end{dmath*} \end{minipage} & $8$ & $1.17$ & $0.00488$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.91 - 0.0331 \tan{\left(\tan{\left(x_{0}^{2} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $1.17$ & $9.14 \cdot 10^{-6}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.91 + \frac{\tan{\left(\tan{\left(x_{0}^{2} \right)} \right)}}{48.4 - x_{0}} \end{dmath*} \end{minipage} & $10$ & $1.17$ & $0.000895$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

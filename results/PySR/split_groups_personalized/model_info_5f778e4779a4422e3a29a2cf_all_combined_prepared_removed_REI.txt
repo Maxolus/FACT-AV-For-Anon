@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T14:08:45+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+(x0 - tan(1.0692276**x0))*0.048316233
+
+LATEX
+\left(x_{0} - \tan{\left({1.07}^{x_{0}} \right)}\right) 0.0483
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.63$ & $1$ & $0.197$ & $0.0$ \\
+$y = x_{0} \cdot 0.0473$ & $3$ & $0.106$ & $0.307$ \\
+$y = \sqrt{x_{0}} - 5.12$ & $4$ & $0.105$ & $0.0145$ \\
+$y = \cos^{2}{\left(\sqrt{x_{0}} \right)} + 3.04$ & $5$ & $0.104$ & $0.00652$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(- x_{0} + \sin{\left(x_{0} \right)}\right) \left(-0.0473\right) \end{dmath*} \end{minipage} & $6$ & $0.0990$ & $0.0516$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(\tan{\left(x_{0} \right)} \right)}\right) 0.0471 \end{dmath*} \end{minipage} & $7$ & $0.0868$ & $0.132$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} - \tan{\left({1.07}^{x_{0}} \right)}\right) 0.0483 \end{dmath*} \end{minipage} & $8$ & $0.0584$ & $0.395$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} - \left|{\tan{\left(\tan{\left(x_{0} \cdot 165. \right)} \right)}}\right|\right) 0.0493 \end{dmath*} \end{minipage} & $10$ & $0.0498$ & $0.0795$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

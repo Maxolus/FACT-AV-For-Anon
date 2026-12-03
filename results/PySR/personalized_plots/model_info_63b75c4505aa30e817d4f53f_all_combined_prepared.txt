@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T17:27:36+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.986148 - tan(cos(1.6630764/cos(x0))**8)**2
+
+LATEX
+4.99 - \tan^{2}{\left(\cos^{8}{\left(\frac{1.66}{\cos{\left(x_{0} \right)}} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.80$ & $1$ & $0.285$ & $0.0$ \\
+$y = \cos^{2}{\left(x_{0} \right)} - -4.36$ & $4$ & $0.256$ & $0.0361$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.46 - \cos^{2}{\left(\cos{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.231$ & $0.101$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.25 - \cos^{2}{\left(\frac{x_{0}}{0.815} \right)} \end{dmath*} \end{minipage} & $6$ & $0.208$ & $0.108$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.13 - \cos^{2}{\left(\frac{0.852}{\cos^{2}{\left(x_{0} \right)}} \right)} \end{dmath*} \end{minipage} & $7$ & $0.133$ & $0.444$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.93 - \cos^{8}{\left(\frac{0.819}{\cos{\left(x_{0} \right)}} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0746$ & $0.579$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.99 - \tan{\left(\cos^{8}{\left(\frac{0.814}{\cos{\left(x_{0} \right)}} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.0265$ & $1.03$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.99 - \tan^{2}{\left(\cos^{8}{\left(\frac{1.66}{\cos{\left(x_{0} \right)}} \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.0148$ & $0.582$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

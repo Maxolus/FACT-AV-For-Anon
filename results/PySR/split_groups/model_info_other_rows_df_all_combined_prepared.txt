@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-02T22:12:06+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+x0/20.24716
+
+LATEX
+\frac{x_{0}}{20.2}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.79$ & $1$ & $0.931$ & $0.0$ \\
+$y = \frac{x_{0}}{20.2}$ & $3$ & $0.896$ & $0.0189$ \\
+$y = 0.434 \sqrt{x_{0}}$ & $4$ & $0.895$ & $0.00188$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(-1\right) \left(-6.54\right) - \frac{210.}{x_{0}} \end{dmath*} \end{minipage} & $5$ & $0.891$ & $0.00441$ \\
+$y = 15.7 - \frac{51.8}{\log{\left(x_{0} \right)}}$ & $6$ & $0.891$ & $1.15 \cdot 10^{-5}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sqrt{0.186 x_{0} - \cos{\left(x_{0}^{2} \right)}} \end{dmath*} \end{minipage} & $8$ & $0.888$ & $0.00165$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sqrt{0.295 x_{0} - \cos{\left(x_{0}^{2} \right)}} - 0.980 \end{dmath*} \end{minipage} & $10$ & $0.886$ & $0.000621$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

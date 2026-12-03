@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T02:28:37+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.9995 + tan(x0*5.002517)**3*(-1.5419016e-6)
+
+LATEX
+5.00 + \tan^{3}{\left(x_{0} \cdot 5.00 \right)} \left(-1.54 \cdot 10^{-6}\right)
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.95$ & $1$ & $0.0499$ & $0.0$ \\
+$y = \frac{21.5}{\log{\left(x_{0} \right)}}$ & $4$ & $0.0479$ & $0.0136$ \\
+$y = 5.70 + x_{0} \left(-0.00977\right)$ & $5$ & $0.0470$ & $0.0187$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.93 + \sin{\left(x_{0} \right)} \left(-0.0918\right) \end{dmath*} \end{minipage} & $6$ & $0.0454$ & $0.0340$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.91 + \sin{\left(\tan{\left(x_{0} \right)} \right)} \left(-0.142\right) \end{dmath*} \end{minipage} & $7$ & $0.0410$ & $0.102$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 + \tan{\left(x_{0} \left(-2.07\right) \right)} \left(-0.00565\right) \end{dmath*} \end{minipage} & $8$ & $0.000116$ & $5.87$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 + \tan^{3}{\left(x_{0} \cdot 5.00 \right)} \left(-1.54 \cdot 10^{-6}\right) \end{dmath*} \end{minipage} & $9$ & $2.78 \cdot 10^{-7}$ & $6.03$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

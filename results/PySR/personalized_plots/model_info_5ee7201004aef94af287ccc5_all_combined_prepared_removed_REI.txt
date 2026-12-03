@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T04:58:13+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(tan(cos(3.785044179361*x0**2)**2)**4) + 4.040758
+
+LATEX
+\cos{\left(\tan^{4}{\left(\cos^{2}{\left(3.79 x_{0}^{2} \right)} \right)} \right)} + 4.04
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.88$ & $1$ & $0.147$ & $0.0$ \\
+$y = 4.86 + \frac{1}{x_{0}}$ & $4$ & $0.147$ & $0.000222$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\log{\left(x_{0} \right)} \right)} + 4.74 \end{dmath*} \end{minipage} & $5$ & $0.144$ & $0.0203$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\cos{\left(x_{0}^{2} \right)} \right)} + 4.09 \end{dmath*} \end{minipage} & $6$ & $0.131$ & $0.0937$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\tan{\left(x_{0} \right)} + 7.11 \right)} + 3.95 \end{dmath*} \end{minipage} & $7$ & $0.0474$ & $1.02$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\left(\tan{\left(x_{0} \right)} + 6.81\right)^{3} \right)} + 3.95 \end{dmath*} \end{minipage} & $8$ & $0.0474$ & $0.000325$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(\cos^{2}{\left(3.79 x_{0}^{2} \right)} \right)} \right)} + 4.04 \end{dmath*} \end{minipage} & $9$ & $0.0263$ & $0.590$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan^{4}{\left(\cos^{2}{\left(3.79 x_{0}^{2} \right)} \right)} \right)} + 4.04 \end{dmath*} \end{minipage} & $10$ & $0.00617$ & $1.45$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T06:43:35+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(0.526184093890311*x0**3) + 3.261512
+
+LATEX
+\cos{\left(0.526 x_{0}^{3} \right)} + 3.26
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.25$ & $1$ & $0.388$ & $0.0$ \\
+$y = x_{0}^{0.272}$ & $3$ & $0.375$ & $0.0160$ \\
+$y = 0.372 \sqrt{x_{0}}$ & $4$ & $0.371$ & $0.0115$ \\
+$y = \cos^{3}{\left(x_{0} \right)} + 3.23$ & $5$ & $0.333$ & $0.108$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 2.67 \right)} + 2.71$ & $6$ & $0.271$ & $0.204$ \\
+$y = \cos{\left(0.526 x_{0}^{3} \right)} + 3.26$ & $7$ & $0.137$ & $0.680$ \\
+$y = \cos^{3}{\left(0.526 x_{0}^{3} \right)} + 3.24$ & $8$ & $0.112$ & $0.204$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\cos^{3}{\left(0.526 x_{0}^{3} \right)} \right)} + 3.24 \end{dmath*} \end{minipage} & $9$ & $0.112$ & $0.00360$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = x_{0}^{0.270} + \cos^{3}{\left(0.526 x_{0}^{3} \right)} \end{dmath*} \end{minipage} & $10$ & $0.109$ & $0.0279$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

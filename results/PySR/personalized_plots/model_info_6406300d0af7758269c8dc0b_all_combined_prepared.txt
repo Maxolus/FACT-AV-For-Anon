@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T23:07:28+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos((x0 - tan(x0))/(-12.893964))**2*4.997381
+
+LATEX
+\cos^{2}{\left(\frac{x_{0} - \tan{\left(x_{0} \right)}}{-12.9} \right)} 5.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.70$ & $1$ & $2.31$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $1.70$ & $0.152$ \\
+$y = \sqrt{x_{0} - 63.1}$ & $4$ & $1.19$ & $0.362$ \\
+$y = - 5.05 \cos{\left(\sqrt{x_{0}} \right)}$ & $5$ & $0.997$ & $0.174$ \\
+$y = \sin{\left(\frac{x_{0}}{10.4} \right)} 4.82$ & $6$ & $0.801$ & $0.219$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\frac{x_{0}}{-10.5} \right)} \right)} 4.69 \end{dmath*} \end{minipage} & $7$ & $0.778$ & $0.0284$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.71 \cos^{2}{\left(\cos^{2}{\left(1.92 \sqrt{x_{0}} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.756$ & $0.0282$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0} - \tan{\left(x_{0} \right)}}{-12.9} \right)} 5.00 \end{dmath*} \end{minipage} & $9$ & $0.503$ & $0.408$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\frac{x_{0} - \tan{\left(x_{0} \right)}}{-7.27} \right)} \right)} 4.96 \end{dmath*} \end{minipage} & $10$ & $0.363$ & $0.327$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

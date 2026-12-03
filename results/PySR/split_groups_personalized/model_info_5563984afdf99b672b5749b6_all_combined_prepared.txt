@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T03:28:43+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(tan(0.3033039 - x0)) + 4.1651063
+
+LATEX
+\cos{\left(\tan{\left(0.303 - x_{0} \right)} \right)} + 4.17
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.58$ & $1$ & $0.432$ & $0.0$ \\
+$y = \cos^{2}{\left(x_{0} \right)} - -4.13$ & $4$ & $0.380$ & $0.0422$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\tan{\left(x_{0} \right)} \right)} + 4.75 \end{dmath*} \end{minipage} & $5$ & $0.337$ & $0.122$ \\
+$y = 4.70 + \frac{0.0454}{\cos{\left(x_{0} \right)}}$ & $6$ & $0.189$ & $0.578$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(0.303 - x_{0} \right)} \right)} + 4.17 \end{dmath*} \end{minipage} & $7$ & $0.127$ & $0.398$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan^{2}{\left(0.526 - x_{0} \right)} \right)} + 4.12 \end{dmath*} \end{minipage} & $8$ & $0.114$ & $0.105$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(\tan{\left(\sin{\left(x_{0} - 13.0 \right)} \right)} \right)} \right)} + 4.15 \end{dmath*} \end{minipage} & $9$ & $0.0954$ & $0.181$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\cos{\left(\tan{\left(\tan{\left(\sin{\left(13.0 - x_{0} \right)} \right)} \right)} \right)} \right)} + 4.20 \end{dmath*} \end{minipage} & $10$ & $0.0918$ & $0.0390$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

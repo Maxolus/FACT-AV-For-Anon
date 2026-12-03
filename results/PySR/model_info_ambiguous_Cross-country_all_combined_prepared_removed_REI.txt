@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-02T19:02:30+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 300
+maxsize: 10
+reproducible: yes
+SYMPY
+(x0 + tan(x0*(-0.15704033)))**0.31216052
+
+LATEX
+\left(x_{0} + \tan{\left(x_{0} \left(-0.157\right) \right)}\right)^{0.312}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.88$ & $1$ & $1.04$ & $0.0$ \\
+$y = x_{0}^{0.313}$ & $3$ & $1.04$ & $0.000279$ \\
+$y = \log{\left(x_{0} \right)}^{0.924}$ & $4$ & $1.04$ & $0.00147$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.02 - \cos^{2}{\left(\log{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $1.04$ & $0.000489$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.02 - \tan{\left(\cos^{2}{\left(\log{\left(x_{0} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $6$ & $1.04$ & $4.24 \cdot 10^{-5}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.02 - \frac{\cos^{2}{\left(x_{0}^{3} \right)}}{4.02} \end{dmath*} \end{minipage} & $7$ & $1.04$ & $0.00224$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(x_{0} \left(-0.157\right) \right)}\right)^{0.312} \end{dmath*} \end{minipage} & $8$ & $1.03$ & $0.00740$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(\frac{x_{0}}{-0.864} + x_{0} \right)}\right)^{0.312} \end{dmath*} \end{minipage} & $10$ & $1.03$ & $0.000108$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

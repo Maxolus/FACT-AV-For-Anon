@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T00:07:06+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+(tan(Abs(tan(x0*0.3104025))) + 164.0772)**0.27149826
+
+LATEX
+\left(\tan{\left(\left|{\tan{\left(x_{0} \cdot 0.310 \right)}}\right| \right)} + 164.\right)^{0.271}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.95$ & $1$ & $0.0475$ & $0.0$ \\
+$y = e^{x_{0}^{0.0732}}$ & $4$ & $0.0471$ & $0.00298$ \\
+$y = 3.63 - x_{0} \left(-0.00413\right)$ & $5$ & $0.0470$ & $0.00223$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\sin{\left(x_{0} \right)} + 22.0\right)^{0.445} \end{dmath*} \end{minipage} & $6$ & $0.0440$ & $0.0661$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \frac{\cos{\left(\tan{\left(x_{0} \right)} \right)}}{7.77} + 3.92 \end{dmath*} \end{minipage} & $7$ & $0.0405$ & $0.0826$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\tan{\left(\frac{x_{0}}{-0.0176} \right)} + 112.\right)^{0.294} \end{dmath*} \end{minipage} & $8$ & $0.000446$ & $4.51$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\tan{\left(\tan{\left(x_{0} \cdot 0.310 \right)} \right)} + 165.\right)^{0.271} \end{dmath*} \end{minipage} & $9$ & $8.31 \cdot 10^{-5}$ & $1.68$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\tan{\left(\left|{\tan{\left(x_{0} \cdot 0.310 \right)}}\right| \right)} + 164.\right)^{0.271} \end{dmath*} \end{minipage} & $10$ & $5.10 \cdot 10^{-5}$ & $0.489$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

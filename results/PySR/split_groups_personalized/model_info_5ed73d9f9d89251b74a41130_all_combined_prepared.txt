@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T00:56:54+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(log(x0)**3)**2 + 3.3863463
+
+LATEX
+\cos^{2}{\left(\log{\left(x_{0} \right)}^{3} \right)} + 3.39
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.92$ & $1$ & $0.132$ & $0.0$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(-1\right) \left(-3.91\right) + \frac{1}{x_{0}} \end{dmath*} \end{minipage} & $4$ & $0.132$ & $8.29 \cdot 10^{-5}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\sin{\left(x_{0} \right)} \right)} + 3.19 \end{dmath*} \end{minipage} & $5$ & $0.122$ & $0.0803$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\log{\left(x_{0} \right)}^{3} \right)} + 3.39 \end{dmath*} \end{minipage} & $6$ & $0.0477$ & $0.937$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\cos^{2}{\left(\log{\left(x_{0} \right)}^{3} \right)} \right)} + 3.48 \end{dmath*} \end{minipage} & $7$ & $0.0411$ & $0.149$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\log{\left(x_{0} - 2.11 \right)}^{3} \right)} \right)} + 3.20 \end{dmath*} \end{minipage} & $9$ & $0.0402$ & $0.0109$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\log{\left(\frac{1}{x_{0} - 2.11} \right)}^{3} \right)} \right)} + 3.20 \end{dmath*} \end{minipage} & $10$ & $0.0402$ & $2.31 \cdot 10^{-6}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

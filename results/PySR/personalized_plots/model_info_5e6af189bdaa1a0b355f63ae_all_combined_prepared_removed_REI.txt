@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T11:59:29+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(1/Abs(sin(x0**3))) + 3.9957173
+
+LATEX
+\sin{\left(\frac{1}{\left|{\sin{\left(x_{0}^{3} \right)}}\right|} \right)} + 4.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.63$ & $1$ & $0.622$ & $0.0$ \\
+$y = 4.61 + \frac{1}{x_{0}}$ & $4$ & $0.622$ & $6.07 \cdot 10^{-6}$ \\
+$y = \cos^{3}{\left(x_{0} \right)} + 4.60$ & $5$ & $0.552$ & $0.118$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 74.7 \right)} + 4.06$ & $6$ & $0.361$ & $0.425$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(x_{0} \cdot 2.71 \right)} \right)} + 4.25 \end{dmath*} \end{minipage} & $7$ & $0.194$ & $0.619$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\left|{\sin{\left(x_{0}^{3} \right)}}\right|} \right)} + 4.00 \end{dmath*} \end{minipage} & $8$ & $0.127$ & $0.430$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\sin{\left(\frac{1}{\left|{\sin{\left(x_{0}^{3} \right)}}\right|} \right)} \right)} + 3.76 \end{dmath*} \end{minipage} & $9$ & $0.114$ & $0.104$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\sin{\left(\frac{1}{\left|{\tan{\left(\sin{\left(x_{0}^{3} \right)} \right)}}\right|} \right)} \right)} + 3.92 \end{dmath*} \end{minipage} & $10$ & $0.104$ & $0.0925$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T03:52:29+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.3737724 - cos(x0**3.4395883)**8
+
+LATEX
+3.37 - \cos^{8}{\left(x_{0}^{3.44} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.13$ & $1$ & $0.297$ & $0.0$ \\
+$y = x_{0}^{0.263}$ & $3$ & $0.285$ & $0.0210$ \\
+$y = 0.357 \sqrt{x_{0}}$ & $4$ & $0.279$ & $0.0183$ \\
+$y = x_{0} \cdot 0.0244 + 1.25$ & $5$ & $0.279$ & $0.00362$ \\
+$y = 3.54 - \cos^{2}{\left(x_{0}^{3.44} \right)}$ & $6$ & $0.138$ & $0.701$ \\
+$y = 3.37 - \cos^{8}{\left(x_{0}^{3.44} \right)}$ & $7$ & $0.0951$ & $0.373$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.44 - \tan{\left(\cos^{8}{\left(x_{0}^{3.44} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0721$ & $0.276$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.37 - \tan^{1.25}{\left(\cos^{8}{\left(x_{0}^{3.75} \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.0693$ & $0.0199$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T10:18:37+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.0942154 - tan(cos((x0 - 1*0.06658026)**3.9707968)**2)
+
+LATEX
+4.09 - \tan{\left(\cos^{2}{\left(\left(x_{0} - 0.0666\right)^{3.97} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.27$ & $1$ & $0.596$ & $0.0$ \\
+$y = x_{0}^{0.272}$ & $3$ & $0.595$ & $0.000559$ \\
+$y = \log{\left(x_{0} \right)}^{0.805}$ & $4$ & $0.594$ & $0.00110$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.71 - \cos^{2}{\left(\tan{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.519$ & $0.135$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.74 - \cos^{2}{\left(x_{0} \left(-17.7\right) \right)} \end{dmath*} \end{minipage} & $6$ & $0.262$ & $0.682$ \\
+$y = 5.09 - e^{\cos^{2}{\left(x_{0}^{3.97} \right)}}$ & $7$ & $0.197$ & $0.284$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.09 - \tan{\left(\cos^{2}{\left(\left(x_{0} - 0.0666\right)^{3.97} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.123$ & $0.238$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.98 - \tan{\left(\cos^{4}{\left(\left(x_{0} - 0.0666\right)^{3.97} \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.120$ & $0.0225$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

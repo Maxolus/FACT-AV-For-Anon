@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T23:12:08+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+(x0 + tan(x0**3*0.42864883))**0.3633708
+
+LATEX
+\left(x_{0} + \tan{\left(x_{0}^{3} \cdot 0.429 \right)}\right)^{0.363}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.80$ & $1$ & $0.0850$ & $0.0$ \\
+$y = x_{0}^{0.362}$ & $3$ & $0.0617$ & $0.160$ \\
+$y = 0.549 \sqrt{x_{0}}$ & $4$ & $0.0613$ & $0.00652$ \\
+$y = 6.98 - \frac{166.}{x_{0}}$ & $5$ & $0.0599$ & $0.0240$ \\
+$y = 5.37 - \frac{1.86 \cdot 10^{7}}{x_{0}^{4}}$ & $6$ & $0.0578$ & $0.0356$ \\
+$y = 4.97 - \frac{1.27 \cdot 10^{29}}{x_{0}^{16}}$ & $7$ & $0.0516$ & $0.114$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(x_{0} \cdot 0.487 \right)}\right)^{0.363} \end{dmath*} \end{minipage} & $8$ & $0.0382$ & $0.301$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(x_{0}^{3} \cdot 0.429 \right)}\right)^{0.363} \end{dmath*} \end{minipage} & $9$ & $0.0260$ & $0.382$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(\frac{0.429}{\frac{1}{x_{0}^{3}}} \right)}\right)^{0.363} \end{dmath*} \end{minipage} & $10$ & $0.0242$ & $0.0750$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

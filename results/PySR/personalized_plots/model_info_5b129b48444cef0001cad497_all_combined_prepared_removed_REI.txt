@@ -1,0 +1,37 @@
+PROVENANCE
+generated_utc: 2026-09-04T12:09:31+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+log(tan(x0 + 0.22564127) + 185.80667)**0.9734209
+
+LATEX
+\log{\left(\tan{\left(x_{0} + 0.226 \right)} + 186. \right)}^{0.973}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.94$ & $1$ & $0.0554$ & $0.0$ \\
+$y = \log{\left(x_{0} + 64.4 \right)}$ & $4$ & $0.0550$ & $0.00213$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\sin{\left(x_{0} \right)} + 140. \right)} \end{dmath*} \end{minipage} & $5$ & $0.0546$ & $0.00680$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(e^{\cos^{2}{\left(x_{0} \right)}} \right)} + 4.05 \end{dmath*} \end{minipage} & $6$ & $0.0497$ & $0.0943$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} + 63.1 \right)} + 149. \right)} \end{dmath*} \end{minipage} & $7$ & $0.000178$ & $5.63$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} + 0.226 \right)} + 186. \right)}^{0.973} \end{dmath*} \end{minipage} & $9$ & $0.000101$ & $0.282$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

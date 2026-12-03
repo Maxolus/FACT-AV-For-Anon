@@ -1,29 +1,56 @@
 import os
+import subprocess
+import sys
 
-def main(): 
-    os.system("python video_demo.py inputs/Ueberland.mp4 configs/cityscapes/upernet_internimage_t_512x1024_160k_cityscapes.py ckpts/upernet_internimage_t_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/UeberlandInternImage-82_58.avi")
+SCENARIOS = ["Ueberland", "3Spurig", "NeueMitte", "Spielstrasse"]
 
-    os.system("python video_demo.py inputs/Ueberland.mp4 configs/cityscapes/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.py ckpts/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/UeberlandInternImage-83_68.avi")
+MODELS = [
+    (
+        "82_58",
+        "configs/cityscapes/upernet_internimage_t_512x1024_160k_cityscapes.py",
+        "ckpts/upernet_internimage_t_512x1024_160k_cityscapes.pth",
+    ),
+    (
+        "83_68",
+        "configs/cityscapes/upernet_internimage_l_512x1024_160k_cityscapes.py",
+        "ckpts/upernet_internimage_l_512x1024_160k_cityscapes.pth",
+    ),
+    (
+        "85_16",
+        "configs/cityscapes/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.py",
+        "ckpts/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.pth",
+    ),
+    (
+        "86_20",
+        "configs/cityscapes/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.py",
+        "ckpts/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.pth",
+    ),
+]
 
-    os.system("python video_demo.py inputs/Ueberland.mp4 configs/cityscapes/upernet_internimage_l_512x1024_160k_cityscapes.py ckpts/upernet_internimage_l_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/UeberlandInternImage-85_16.avi")
 
-    os.system("python video_demo.py inputs/Ueberland.mp4 configs/cityscapes/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.py ckpts/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/UeberlandInternImage-86_20.avi")
+def main() -> None:
+    for scenario in SCENARIOS:
+        input_video = os.path.join("inputs", f"{scenario}.mp4")
+        if not os.path.exists(input_video):
+            print(f"Skipping missing input video: {input_video}")
+            continue
+        for miou_tag, config_path, ckpt_path in MODELS:
+            output_video = os.path.join("inputs", f"{scenario}InternImage-{miou_tag}.avi")
+            subprocess.run(
+                [
+                    sys.executable,
+                    "video_demo.py",
+                    input_video,
+                    config_path,
+                    ckpt_path,
+                    "--palette",
+                    "cityscapes",
+                    "--output-file",
+                    output_video,
+                ],
+                check=True,
+            )
 
-    os.system("python video_demo.py inputs/3Spurig.mp4 configs/cityscapes/upernet_internimage_t_512x1024_160k_cityscapes.py ckpts/upernet_internimage_t_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/3SpurigInternImage-82_58.avi")
 
-    os.system("python video_demo.py inputs/3Spurig.mp4 configs/cityscapes/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.py ckpts/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/3SpurigInternImage-83_68.avi")
-
-    os.system("python video_demo.py inputs/3Spurig.mp4 configs/cityscapes/upernet_internimage_l_512x1024_160k_cityscapes.py ckpts/upernet_internimage_l_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/3SpurigInternImage-85_16.avi")
-
-    os.system("python video_demo.py inputs/3Spurig.mp4 configs/cityscapes/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.py ckpts/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/3SpurigInternImage-86_20.avi")
-
-    os.system("python video_demo.py inputs/Spielstrasse.mp4 configs/cityscapes/upernet_internimage_t_512x1024_160k_cityscapes.py ckpts/upernet_internimage_t_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/SpielstrasseInternImage-82_58.avi")
-
-    os.system("python video_demo.py inputs/Spielstrasse.mp4 configs/cityscapes/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.py ckpts/segformer_internimage_l_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/SpielstrasseInternImage-83_68.avi")
-
-    os.system("python video_demo.py inputs/Spielstrasse.mp4 configs/cityscapes/upernet_internimage_l_512x1024_160k_cityscapes.py ckpts/upernet_internimage_l_512x1024_160k_cityscapes.pth --palette cityscapes --output-file inputs/SpielstrasseInternImage-85_16.avi")
-
-    os.system("python video_demo.py inputs/Spielstrasse.mp4 configs/cityscapes/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.py ckpts/upernet_internimage_xl_512x1024_160k_mapillary2cityscapes.pth --palette cityscapes --output-file inputs/SpielstrasseInternImage-86_20.avi")
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

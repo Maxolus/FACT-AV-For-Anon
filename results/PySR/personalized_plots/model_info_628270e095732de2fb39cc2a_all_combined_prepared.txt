@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T01:22:31+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+5.011802 - tan((cos(x0*(-7.7198997))**8)**5.0524364)
+
+LATEX
+5.01 - \tan{\left(\left(\cos^{8}{\left(x_{0} \left(-7.72\right) \right)}\right)^{5.05} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.90$ & $1$ & $0.0650$ & $0.0$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(-1\right) \left(-4.89\right) + \frac{1}{x_{0}} \end{dmath*} \end{minipage} & $4$ & $0.0649$ & $0.000550$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\log{\left(x_{0} \right)} \right)} + 4.76 \end{dmath*} \end{minipage} & $5$ & $0.0617$ & $0.0504$ \\
+$y = 5.33 - \cos^{2}{\left(x_{0} \cdot 9.51 \right)}$ & $6$ & $0.0578$ & $0.0656$ \\
+$y = 5.05 - \cos^{8}{\left(x_{0} \cdot 9.51 \right)}$ & $7$ & $0.0187$ & $1.13$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.01 - \cos^{32}{\left(x_{0} \left(-7.72\right) \right)} \end{dmath*} \end{minipage} & $8$ & $0.00485$ & $1.35$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.01 - \left(\cos^{8}{\left(x_{0} \cdot 7.72 \right)}\right)^{4.85} \end{dmath*} \end{minipage} & $9$ & $0.00416$ & $0.153$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.01 - \tan{\left(\left(\cos^{8}{\left(x_{0} \left(-7.72\right) \right)}\right)^{5.05} \right)} \end{dmath*} \end{minipage} & $10$ & $0.00309$ & $0.296$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

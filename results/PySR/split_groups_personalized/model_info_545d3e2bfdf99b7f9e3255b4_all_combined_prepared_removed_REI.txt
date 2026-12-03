@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T12:57:42+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(-1*0.113109455 + cos(x0*34.709385)**(-2)) + 4.0816145
+
+LATEX
+\sin{\left(\left(-1\right) 0.113 + \frac{1}{\cos^{2}{\left(x_{0} \cdot 34.7 \right)}} \right)} + 4.08
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.71$ & $1$ & $0.347$ & $0.0$ \\
+$y = \log{\left(x_{0} + 35.5 \right)}$ & $4$ & $0.346$ & $0.000895$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.64 - \tanh{\left(\sin{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.285$ & $0.195$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 31.7 \right)} + 4.03$ & $6$ & $0.148$ & $0.651$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(x_{0} \left(-0.512\right) \right)} \right)} + 4.29 \end{dmath*} \end{minipage} & $7$ & $0.0656$ & $0.817$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\cos^{2}{\left(x_{0} \cdot 34.7 \right)}} \right)} + 4.10 \end{dmath*} \end{minipage} & $8$ & $0.00733$ & $2.19$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\left(-1\right) 0.113 + \frac{1}{\cos^{2}{\left(x_{0} \cdot 34.7 \right)}} \right)} + 4.08 \end{dmath*} \end{minipage} & $10$ & $0.00388$ & $0.318$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

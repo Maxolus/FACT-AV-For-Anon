@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T21:42:39+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(0.00588279156720905/cos(x0/0.32317904)**4) + 3.9909816
+
+LATEX
+\cos{\left(\frac{0.00588}{\cos^{4}{\left(\frac{x_{0}}{0.323} \right)}} \right)} + 3.99
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.80$ & $1$ & $0.460$ & $0.0$ \\
+$y = \cos^{2}{\left(x_{0} \right)} + 4.36$ & $4$ & $0.444$ & $0.0118$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\cos^{2}{\left(x_{0} \right)} \right)} + 4.43 \end{dmath*} \end{minipage} & $5$ & $0.421$ & $0.0532$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}}{0.323} \right)} + 4.11 \end{dmath*} \end{minipage} & $6$ & $0.302$ & $0.333$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(\frac{x_{0}}{0.323} \right)} \right)} + 4.13 \end{dmath*} \end{minipage} & $7$ & $0.151$ & $0.695$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan^{3}{\left(\frac{x_{0}}{0.323} \right)} \right)} + 4.02 \end{dmath*} \end{minipage} & $8$ & $0.0856$ & $0.565$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(- \frac{0.0313}{\cos^{2}{\left(\frac{x_{0}}{0.323} \right)}} \right)} + 3.96 \end{dmath*} \end{minipage} & $9$ & $0.0485$ & $0.567$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\frac{0.00588}{\cos^{4}{\left(\frac{x_{0}}{0.323} \right)}} \right)} + 3.99 \end{dmath*} \end{minipage} & $10$ & $0.00164$ & $3.39$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

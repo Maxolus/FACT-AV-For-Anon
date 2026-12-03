@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T15:01:04+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.116773 - cos(tan(x0/0.06647319))**2
+
+LATEX
+3.12 - \cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.0665} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 2.69$ & $1$ & $0.246$ & $0.0$ \\
+$y = x_{0} \cdot 0.0348$ & $3$ & $0.234$ & $0.0248$ \\
+$y = 3.23 - \cos^{2}{\left(x_{0} \right)}$ & $4$ & $0.230$ & $0.0197$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\cos^{2}{\left(x_{0} \right)} \right)} + 1.88 \end{dmath*} \end{minipage} & $5$ & $0.210$ & $0.0878$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.12 - \cos^{2}{\left(\frac{x_{0}}{0.0665} \right)} \end{dmath*} \end{minipage} & $6$ & $0.0885$ & $0.866$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.12 - \cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.0665} \right)} \right)} \end{dmath*} \end{minipage} & $7$ & $0.0527$ & $0.518$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.25 - \tan{\left(\cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.0665} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0484$ & $0.0855$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.25 - \cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.0665} \right)} \right)} 1.28 \end{dmath*} \end{minipage} & $9$ & $0.0428$ & $0.123$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(3.24 - \cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.0665} \right)} \right)} \right)} + 3.12 \end{dmath*} \end{minipage} & $10$ & $0.0411$ & $0.0396$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

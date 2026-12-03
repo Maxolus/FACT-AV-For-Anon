@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T17:22:02+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+tanh(cos(tan(x0*1.5029095))*5.392748) + 2.9919581
+
+LATEX
+\tanh{\left(\cos{\left(\tan{\left(x_{0} \cdot 1.50 \right)} \right)} 5.39 \right)} + 2.99
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.55$ & $1$ & $0.647$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $0.522$ & $0.108$ \\
+$y = \sqrt{x_{0}} - 5.20$ & $4$ & $0.514$ & $0.0146$ \\
+$y = 3.38 - \cos{\left(x_{0}^{2} \right)}$ & $5$ & $0.438$ & $0.161$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 8.49 \right)} + 2.94$ & $6$ & $0.381$ & $0.140$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\tan{\left(x_{0} \cdot 1.50 \right)} \right)} + 3.14 \end{dmath*} \end{minipage} & $7$ & $0.101$ & $1.33$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\frac{1}{\cos{\left(\tan{\left(x_{0} \cdot 1.50 \right)} \right)}} \right)} + 3.01 \end{dmath*} \end{minipage} & $9$ & $0.0713$ & $0.173$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tanh{\left(\cos{\left(\tan{\left(x_{0} \cdot 1.50 \right)} \right)} 5.39 \right)} + 2.99 \end{dmath*} \end{minipage} & $10$ & $0.00668$ & $2.37$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

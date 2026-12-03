@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T22:58:05+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+5.0000334 - (cos((1.1754262*x0)**2.0238278)**2)**102.19527
+
+LATEX
+5.00 - \left(\cos^{2}{\left(\left(1.18 x_{0}\right)^{2.02} \right)}\right)^{102.}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.90$ & $1$ & $0.0900$ & $0.0$ \\
+$y = x_{0}^{0.366}$ & $3$ & $0.0799$ & $0.0593$ \\
+$y = \log{\left(x_{0} \right)}^{1.08}$ & $4$ & $0.0794$ & $0.00637$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.64 - \cos{\left(\sin{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.0731$ & $0.0833$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.95 - \left(\cos^{2}{\left(x_{0} \right)}\right)^{1.21 \cdot 10^{3}} \end{dmath*} \end{minipage} & $6$ & $0.0474$ & $0.434$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.95 - \left(\cos^{6}{\left(x_{0} \right)}\right)^{409.} \end{dmath*} \end{minipage} & $7$ & $0.0474$ & $3.80 \cdot 10^{-7}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \left(\cos^{2}{\left(x_{0}^{2.02} \right)}\right)^{90.0} \end{dmath*} \end{minipage} & $8$ & $2.57 \cdot 10^{-5}$ & $7.52$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \left(\cos^{2}{\left(\tan{\left(x_{0}^{2.02} \right)} \right)}\right)^{88.3} \end{dmath*} \end{minipage} & $9$ & $2.43 \cdot 10^{-5}$ & $0.0565$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \left(\cos^{2}{\left(\left(1.18 x_{0}\right)^{2.02} \right)}\right)^{102.} \end{dmath*} \end{minipage} & $10$ & $1.65 \cdot 10^{-5}$ & $0.385$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

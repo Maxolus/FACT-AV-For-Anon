@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T03:40:41+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(cos(x0/0.021664392)**2)**2*3.3074002
+
+LATEX
+\cos^{2}{\left(\cos^{2}{\left(\frac{x_{0}}{0.0217} \right)} \right)} 3.31
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 2.52$ & $1$ & $0.712$ & $0.0$ \\
+$y = x_{0} \cdot 0.0330$ & $3$ & $0.667$ & $0.0329$ \\
+$y = e^{\cos^{2}{\left(\frac{x_{0}}{0.0191} \right)}}$ & $5$ & $0.629$ & $0.0293$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = e^{\cos^{2}{\left(\cos^{2}{\left(\frac{x_{0}}{0.0216} \right)} \right)}} \end{dmath*} \end{minipage} & $6$ & $0.348$ & $0.590$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\frac{x_{0}}{0.0217} \right)} \right)} 3.31 \end{dmath*} \end{minipage} & $7$ & $0.221$ & $0.454$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(e^{\cos^{2}{\left(\cos^{8}{\left(\frac{x_{0}}{0.0626} \right)} \right)}}\right)^{1.13} \end{dmath*} \end{minipage} & $9$ & $0.213$ & $0.0184$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = e^{\cos^{2}{\left(\tan{\left(\cos^{6}{\left(\frac{x_{0}}{0.0626} \right)} \right)} \right)}} + 0.444 \end{dmath*} \end{minipage} & $10$ & $0.209$ & $0.0210$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

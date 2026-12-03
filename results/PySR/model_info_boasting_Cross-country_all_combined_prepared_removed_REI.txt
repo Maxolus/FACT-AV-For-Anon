@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-02T19:39:00+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 300
+maxsize: 10
+reproducible: yes
+SYMPY
+x0**0.32152656
+
+LATEX
+x_{0}^{0.322}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.03$ & $1$ & $0.913$ & $0.0$ \\
+$y = x_{0}^{0.322}$ & $3$ & $0.903$ & $0.00522$ \\
+$y = \log{\left(x_{0} - 19.9 \right)}$ & $4$ & $0.903$ & $0.000238$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = - 4.35 \sin{\left(\log{\left(x_{0} \right)} \right)} \end{dmath*} \end{minipage} & $5$ & $0.903$ & $0.000401$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(x_{0}^{3} \right)}\right)^{0.320} \end{dmath*} \end{minipage} & $7$ & $0.901$ & $0.00102$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(x_{0} + \tan{\left(x_{0}^{3} \right)} - 21.2 \right)} \end{dmath*} \end{minipage} & $8$ & $0.901$ & $0.000145$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(\left(x_{0} - 28.6\right)^{3} \right)}\right)^{0.322} \end{dmath*} \end{minipage} & $9$ & $0.899$ & $0.00172$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(x_{0} + \tan{\left(\left(x_{0} - 28.6\right)^{3} \right)} - 19.6 \right)} \end{dmath*} \end{minipage} & $10$ & $0.899$ & $0.000233$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

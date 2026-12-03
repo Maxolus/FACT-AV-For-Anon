@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T11:06:25+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+3.367271 - sin(x0*(-254.99754))
+
+LATEX
+3.37 - \sin{\left(x_{0} \left(-255.\right) \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.58$ & $1$ & $0.560$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $0.484$ & $0.0724$ \\
+$y = e^{0.0165 x_{0}}$ & $4$ & $0.484$ & $3.10 \cdot 10^{-7}$ \\
+$y = {1.02}^{x_{0}} - -0.255$ & $5$ & $0.483$ & $0.00311$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.37 - \sin{\left(x_{0} \left(-255.\right) \right)} \end{dmath*} \end{minipage} & $6$ & $0.191$ & $0.929$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.42 - \sin{\left(\frac{1}{\sin{\left(x_{0} \left(-143.\right) \right)}} \right)} \end{dmath*} \end{minipage} & $8$ & $0.185$ & $0.0162$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.45 - \tanh{\left(\sin{\left(\frac{1}{\sin{\left(x_{0} \left(-143.\right) \right)}} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.164$ & $0.118$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.47 - \sin{\left(\left(-1\right) \left(-0.329\right) + \frac{1}{\sin{\left(x_{0} \left(-143.\right) \right)}} \right)} \end{dmath*} \end{minipage} & $10$ & $0.149$ & $0.0920$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

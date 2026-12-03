@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T14:29:16+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+(cos(x0*1.8564751)**2)**(-0.06117547)
+
+LATEX
+\left(\cos^{2}{\left(x_{0} \cdot 1.86 \right)}\right)^{-0.0612}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 1.14$ & $1$ & $0.106$ & $0.0$ \\
+$y = \frac{87.2}{x_{0}}$ & $3$ & $0.0991$ & $0.0323$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(x_{0} \right)}\right)^{-0.0590} \end{dmath*} \end{minipage} & $4$ & $0.0916$ & $0.0789$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\tan{\left(x_{0} \right)} \right)}\right)^{-0.116} \end{dmath*} \end{minipage} & $5$ & $0.0748$ & $0.202$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(x_{0} \cdot 1.86 \right)}\right)^{-0.0612} \end{dmath*} \end{minipage} & $6$ & $0.0176$ & $1.45$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\tan{\left(x_{0} \left(-0.328\right) \right)} \right)}\right)^{-0.112} \end{dmath*} \end{minipage} & $7$ & $0.0130$ & $0.307$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\tan{\left(x_{0} \left(-0.328\right) \right)} \right)}\right)^{-0.110} \end{dmath*} \end{minipage} & $8$ & $0.0129$ & $0.00278$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(\tan{\left(x_{0} \left(-0.328\right) \right)} \right)}\right)^{-0.110} - 0.0208 \end{dmath*} \end{minipage} & $10$ & $0.0121$ & $0.0330$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

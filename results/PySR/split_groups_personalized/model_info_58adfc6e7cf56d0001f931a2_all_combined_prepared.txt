@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T04:38:45+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+tan(log(x0 + tan(47.3657558563376*x0)))
+
+LATEX
+\tan{\left(\log{\left(x_{0} + \tan{\left(47.4 x_{0} \right)} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 2.75$ & $1$ & $0.963$ & $0.0$ \\
+$y = {1.01}^{x_{0}}$ & $3$ & $0.862$ & $0.0552$ \\
+$y = 0.000465 x_{0}^{2}$ & $4$ & $0.843$ & $0.0222$ \\
+$y = \tan{\left(0.139 \sqrt{x_{0}} \right)}$ & $5$ & $0.830$ & $0.0160$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} - \tan{\left(x_{0} \right)}\right) 0.0372 \end{dmath*} \end{minipage} & $6$ & $0.656$ & $0.235$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 0.000481 \left(x_{0} - \tan{\left(x_{0} \right)}\right)^{2} \end{dmath*} \end{minipage} & $7$ & $0.610$ & $0.0726$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\log{\left(x_{0} + \tan{\left(47.4 x_{0} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.447$ & $0.311$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\log{\left(x_{0} + \tan{\left(47.4 x_{0} \right)} + 2.06 \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.394$ & $0.0634$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T08:41:42+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+5.0242214 - tan(cos(tan(x0/0.3738348))**6)
+
+LATEX
+5.02 - \tan{\left(\cos^{6}{\left(\tan{\left(\frac{x_{0}}{0.374} \right)} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.53$ & $1$ & $0.328$ & $0.0$ \\
+$y = 4.51 + \frac{1}{x_{0}}$ & $4$ & $0.328$ & $0.000170$ \\
+$y = \cos^{2}{\left(x_{0}^{4} \right)} + 4.06$ & $5$ & $0.294$ & $0.110$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.01 - \cos^{2}{\left(\frac{x_{0}}{0.224} \right)} \end{dmath*} \end{minipage} & $6$ & $0.142$ & $0.727$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.08 - \cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.374} \right)} \right)} \end{dmath*} \end{minipage} & $7$ & $0.0947$ & $0.406$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.27 - \tan{\left(\cos^{2}{\left(\tan{\left(\frac{x_{0}}{0.374} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.0484$ & $0.672$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.02 - \tan{\left(\cos^{6}{\left(\tan{\left(\frac{x_{0}}{0.374} \right)} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.0226$ & $0.761$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.05 - 1.49 \cos^{8}{\left(\tan{\left(\frac{x_{0}}{0.374} \right)} \right)} \end{dmath*} \end{minipage} & $10$ & $0.0203$ & $0.108$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

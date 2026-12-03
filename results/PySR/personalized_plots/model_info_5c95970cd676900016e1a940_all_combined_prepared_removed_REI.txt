@@ -1,0 +1,37 @@
+PROVENANCE
+generated_utc: 2026-09-04T04:43:38+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+log(0.2890826*tan(7.2795734*x0) + 148.49078)
+
+LATEX
+\log{\left(0.289 \tan{\left(7.28 x_{0} \right)} + 149. \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.95$ & $1$ & $0.0499$ & $0.0$ \\
+$y = \log{\left(217. - x_{0} \right)}$ & $4$ & $0.0476$ & $0.0156$ \\
+$y = 4.25 + \frac{52.8}{x_{0}}$ & $5$ & $0.0474$ & $0.00383$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0}^{2} \right)} + 142. \right)} \end{dmath*} \end{minipage} & $6$ & $0.0386$ & $0.207$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(6.35 x_{0} \right)} + 149. \right)} \end{dmath*} \end{minipage} & $7$ & $3.34 \cdot 10^{-5}$ & $7.05$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(0.289 \tan{\left(7.28 x_{0} \right)} + 149. \right)} \end{dmath*} \end{minipage} & $9$ & $1.56 \cdot 10^{-5}$ & $0.382$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T00:45:19+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.9991956 - cos((-x0 - 2.7941933)**4)**32
+
+LATEX
+5.00 - \cos^{32}{\left(\left(- x_{0} - 2.79\right)^{4} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.90$ & $1$ & $0.0900$ & $0.0$ \\
+$y = 4.89 + \frac{1}{x_{0}}$ & $4$ & $0.0899$ & $0.000226$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\log{\left(x_{0} \right)} \right)} + 4.76 \end{dmath*} \end{minipage} & $5$ & $0.0889$ & $0.0119$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}}{16.4} \right)} - -4.79 \end{dmath*} \end{minipage} & $6$ & $0.0789$ & $0.120$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.94 - \left(\cos^{2}{\left(x_{0}^{4} \right)}\right)^{59.7} \end{dmath*} \end{minipage} & $7$ & $0.0483$ & $0.491$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.08 - \cos^{8}{\left(\left(x_{0} - 0.774\right)^{4} \right)} \end{dmath*} \end{minipage} & $8$ & $0.00821$ & $1.77$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.00 - \cos^{32}{\left(\left(- x_{0} - 2.79\right)^{4} \right)} \end{dmath*} \end{minipage} & $9$ & $8.43 \cdot 10^{-5}$ & $4.58$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

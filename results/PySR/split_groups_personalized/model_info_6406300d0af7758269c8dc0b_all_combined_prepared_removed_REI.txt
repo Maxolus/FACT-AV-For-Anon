@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T13:46:59+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+exp(tan(cos(cos(x0**2*27.45447)**2)**2))
+
+LATEX
+e^{\tan{\left(\cos^{2}{\left(\cos^{2}{\left(x_{0}^{2} \cdot 27.5 \right)} \right)} \right)}}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.56$ & $1$ & $2.36$ & $0.0$ \\
+$y = {1.02}^{x_{0}}$ & $3$ & $1.82$ & $0.128$ \\
+$y = \sqrt{x_{0} - 63.4}$ & $4$ & $1.28$ & $0.351$ \\
+$y = - 5.02 \cos{\left(\sqrt{x_{0}} \right)}$ & $5$ & $1.10$ & $0.156$ \\
+$y = 4.88 \cos^{2}{\left(x_{0}^{0.579} \right)}$ & $6$ & $0.784$ & $0.338$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos^{2}{\left(\frac{x_{0}}{7.23} \right)} \right)} 4.77 \end{dmath*} \end{minipage} & $7$ & $0.784$ & $0.000220$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = e^{\tan{\left(\cos^{2}{\left(\cos^{2}{\left(x_{0}^{2} \cdot 27.5 \right)} \right)} \right)}} \end{dmath*} \end{minipage} & $8$ & $0.401$ & $0.670$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = e^{1.62 \cos^{4}{\left(\cos^{2}{\left(x_{0}^{2} \cdot 27.5 \right)} \right)}} \end{dmath*} \end{minipage} & $10$ & $0.342$ & $0.0802$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

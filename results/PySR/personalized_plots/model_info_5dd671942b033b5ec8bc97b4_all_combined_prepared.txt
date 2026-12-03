@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T17:43:36+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(cos(x0 - 0.0373278)**(-2)) + 2.7062345
+
+LATEX
+\sin{\left(\frac{1}{\cos^{2}{\left(x_{0} - 0.0373 \right)}} \right)} + 2.71
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.30$ & $1$ & $0.410$ & $0.0$ \\
+$y = x_{0}^{0.275}$ & $3$ & $0.397$ & $0.0157$ \\
+$y = \cos^{2}{\left(x_{0} \right)} + 2.86$ & $4$ & $0.306$ & $0.262$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\cos^{2}{\left(x_{0} \right)} \right)} + 2.90 \end{dmath*} \end{minipage} & $5$ & $0.305$ & $0.00404$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\cos^{2}{\left(x_{0} \right)}} \right)} + 2.78 \end{dmath*} \end{minipage} & $6$ & $0.193$ & $0.458$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin^{3}{\left(\frac{1}{\cos^{2}{\left(x_{0} \right)}} \right)} + 2.88 \end{dmath*} \end{minipage} & $7$ & $0.187$ & $0.0326$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\cos^{2}{\left(x_{0} - 0.0373 \right)}} \right)} + 2.71 \end{dmath*} \end{minipage} & $8$ & $0.0905$ & $0.724$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\sin{\left(\cos^{2}{\left(x_{0} - 0.0373 \right)} \right)}} \right)} + 2.69 \end{dmath*} \end{minipage} & $9$ & $0.0890$ & $0.0163$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\sin{\left(\sin{\left(\frac{1}{\cos^{2}{\left(x_{0} - 0.0373 \right)}} \right)} \right)} \right)} + 2.65 \end{dmath*} \end{minipage} & $10$ & $0.0829$ & $0.0708$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

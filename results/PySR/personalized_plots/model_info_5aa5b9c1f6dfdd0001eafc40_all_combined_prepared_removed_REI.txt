@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T05:12:36+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.327435 - tan(cos(x0**3.139011)**2)
+
+LATEX
+4.33 - \tan{\left(\cos^{2}{\left(x_{0}^{3.14} \right)} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.79$ & $1$ & $0.693$ & $0.0$ \\
+$y = 4.25 - \cos^{2}{\left(x_{0} \right)}$ & $4$ & $0.645$ & $0.0238$ \\
+$y = \cos^{2}{\left(x_{0}^{2} \right)} + 3.33$ & $5$ & $0.548$ & $0.163$ \\
+$y = 4.22 - \cos^{2}{\left(x_{0}^{3.14} \right)}$ & $6$ & $0.366$ & $0.402$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.33 - \tan{\left(\cos^{2}{\left(x_{0}^{3.14} \right)} \right)} \end{dmath*} \end{minipage} & $7$ & $0.269$ & $0.310$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.31 - \tan^{2}{\left(\cos^{2}{\left(x_{0}^{3.14} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.231$ & $0.152$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.19 - \tan^{2}{\left(\cos^{4}{\left(x_{0}^{1.22} \right)} \right)} \end{dmath*} \end{minipage} & $9$ & $0.225$ & $0.0280$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(x_{0} \right)} - 2.17 \cos^{8}{\left(x_{0}^{1.22} \right)} \end{dmath*} \end{minipage} & $10$ & $0.216$ & $0.0373$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

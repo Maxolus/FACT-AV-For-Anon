@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T06:22:27+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(17.690567/sin(x0))**8 + 2.8408165
+
+LATEX
+\cos^{8}{\left(\frac{17.7}{\sin{\left(x_{0} \right)}} \right)} + 2.84
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.03$ & $1$ & $0.180$ & $0.0$ \\
+$y = 3.01 + \frac{1}{x_{0}}$ & $4$ & $0.180$ & $0.000133$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\tan{\left(x_{0} \right)} \right)} + 2.58 \end{dmath*} \end{minipage} & $5$ & $0.164$ & $0.0908$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}}{0.0299} \right)} + 2.72 \end{dmath*} \end{minipage} & $6$ & $0.101$ & $0.481$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{17.7}{\sin{\left(x_{0} \right)}} \right)} + 2.54 \end{dmath*} \end{minipage} & $7$ & $0.0809$ & $0.227$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\frac{17.7}{\sin{\left(x_{0} \right)}} \right)} + 2.84 \end{dmath*} \end{minipage} & $8$ & $0.0620$ & $0.266$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\cos^{8}{\left(\frac{17.7}{\sin{\left(x_{0} \right)}} \right)} \right)} + 2.80 \end{dmath*} \end{minipage} & $9$ & $0.0563$ & $0.0960$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \tan{\left(\cos^{6}{\left(\sin{\left(\frac{17.7}{\sin{\left(x_{0} \right)}} \right)} \right)} \right)} + 2.70 \end{dmath*} \end{minipage} & $10$ & $0.0529$ & $0.0620$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

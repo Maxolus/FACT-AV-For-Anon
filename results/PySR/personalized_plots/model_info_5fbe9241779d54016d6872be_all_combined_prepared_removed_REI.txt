@@ -1,0 +1,41 @@
+PROVENANCE
+generated_utc: 2026-09-04T12:48:03+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos((x0 - 1*(-0.14395463))**3) + 3.073731
+
+LATEX
+\cos{\left(\left(x_{0} - -0.144\right)^{3} \right)} + 3.07
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.26$ & $1$ & $0.404$ & $0.0$ \\
+$y = 3.26$ & $2$ & $0.404$ & $9.89 \cdot 10^{-8}$ \\
+$y = x_{0}^{0.273}$ & $3$ & $0.392$ & $0.0306$ \\
+$y = 0.373 \sqrt{x_{0}}$ & $4$ & $0.388$ & $0.0100$ \\
+$y = \cos^{3}{\left(x_{0} \right)} + 3.24$ & $5$ & $0.347$ & $0.113$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin^{3}{\left(\cos{\left(x_{0} \right)} \right)} + 3.24 \end{dmath*} \end{minipage} & $6$ & $0.301$ & $0.141$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos{\left(\left(x_{0} - -0.144\right)^{3} \right)} + 3.07 \end{dmath*} \end{minipage} & $7$ & $0.137$ & $0.791$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{3}{\left(\left(x_{0} - -0.144\right)^{3} \right)} + 3.09 \end{dmath*} \end{minipage} & $8$ & $0.121$ & $0.121$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = x_{0} \cdot 0.0400 + \cos{\left(\left(x_{0} - -0.144\right)^{3} \right)} \end{dmath*} \end{minipage} & $9$ & $0.113$ & $0.0699$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = x_{0}^{0.261} + \cos^{3}{\left(\left(x_{0} - -0.144\right)^{3} \right)} \end{dmath*} \end{minipage} & $10$ & $0.110$ & $0.0217$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

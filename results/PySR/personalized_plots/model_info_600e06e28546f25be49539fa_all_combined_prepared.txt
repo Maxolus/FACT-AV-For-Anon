@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T19:10:57+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(sin(1/Abs(cos(x0*2.4739876)))) + 3.2128227
+
+LATEX
+\sin{\left(\sin{\left(\frac{1}{\left|{\cos{\left(x_{0} \cdot 2.47 \right)}}\right|} \right)} \right)} + 3.21
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.90$ & $1$ & $0.0900$ & $0.0$ \\
+$y = x_{0}^{0.314}$ & $3$ & $0.0862$ & $0.0213$ \\
+$y = 0.899 \log{\left(x_{0} \right)}$ & $4$ & $0.0856$ & $0.00689$ \\
+$y = 4.83 - \frac{70.5}{x_{0}}$ & $5$ & $0.0855$ & $0.00206$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(x_{0} \left(-2.47\right) \right)} + 3.23 \end{dmath*} \end{minipage} & $6$ & $0.0720$ & $0.171$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left|{\cos{\left(x_{0} \cdot 2.47 \right)}}\right| + 3.12 \end{dmath*} \end{minipage} & $7$ & $0.0387$ & $0.620$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} + \tan{\left(x_{0} \cdot 0.302 \right)}\right)^{0.317} \end{dmath*} \end{minipage} & $8$ & $0.0178$ & $0.779$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\frac{1}{\left|{\cos{\left(x_{0} \cdot 2.47 \right)}}\right|} \right)} + 3.10 \end{dmath*} \end{minipage} & $9$ & $0.00356$ & $1.61$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin{\left(\sin{\left(\frac{1}{\left|{\cos{\left(x_{0} \cdot 2.47 \right)}}\right|} \right)} \right)} + 3.21 \end{dmath*} \end{minipage} & $10$ & $0.00144$ & $0.907$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

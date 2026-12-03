@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-03T19:49:55+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+sin(cos(x0*5.402229)**32)**4 + 4.000079
+
+LATEX
+\sin^{4}{\left(\cos^{32}{\left(x_{0} \cdot 5.40 \right)} \right)} + 4.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.05$ & $1$ & $0.0225$ & $0.0$ \\
+$y = \log{\left(x_{0} \right)}^{0.953}$ & $4$ & $0.0217$ & $0.0117$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(-1\right) \left(-4.58\right) - \frac{40.6}{x_{0}} \end{dmath*} \end{minipage} & $5$ & $0.0210$ & $0.0341$ \\
+$y = \tan{\left(- \frac{33.5}{x_{0}} \right)} + 4.52$ & $6$ & $0.0210$ & $0.000493$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(x_{0}^{4} \right)}\right)^{x_{0}} + 4.01 \end{dmath*} \end{minipage} & $7$ & $0.0169$ & $0.219$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(\cos^{2}{\left(x_{0} \cdot 5.40 \right)}\right)^{x_{0}} + 4.00 \end{dmath*} \end{minipage} & $8$ & $6.40 \cdot 10^{-6}$ & $7.88$ \\
+$y = \cos^{128}{\left(x_{0} \cdot 5.40 \right)} + 4.00$ & $9$ & $7.85 \cdot 10^{-7}$ & $2.10$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \sin^{4}{\left(\cos^{32}{\left(x_{0} \cdot 5.40 \right)} \right)} + 4.00 \end{dmath*} \end{minipage} & $10$ & $9.66 \cdot 10^{-8}$ & $2.10$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,40 @@
+PROVENANCE
+generated_utc: 2026-09-03T22:29:27+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(x0/0.5327746)**2 + 2.7597497
+
+LATEX
+\cos^{2}{\left(\frac{x_{0}}{0.533} \right)} + 2.76
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.25$ & $1$ & $0.388$ & $0.0$ \\
+$y = x_{0} \cdot 0.0423$ & $3$ & $0.364$ & $0.0313$ \\
+$y = \log{\left(x_{0} - 50.2 \right)}$ & $4$ & $0.353$ & $0.0312$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \log{\left(\tan{\left(x_{0} \right)} + 25.1 \right)} \end{dmath*} \end{minipage} & $5$ & $0.343$ & $0.0295$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\frac{x_{0}}{0.533} \right)} + 2.76 \end{dmath*} \end{minipage} & $6$ & $0.143$ & $0.872$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.26 - \cos^{3}{\left(\frac{x_{0}}{-0.263} \right)} \end{dmath*} \end{minipage} & $7$ & $0.118$ & $0.196$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.26 - \tanh{\left(\cos^{3}{\left(\frac{x_{0}}{-0.263} \right)} \right)} \end{dmath*} \end{minipage} & $8$ & $0.108$ & $0.0878$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 3.26 - 0.826 \cos^{3}{\left(\frac{x_{0}}{-0.263} \right)} \end{dmath*} \end{minipage} & $9$ & $0.104$ & $0.0385$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = - \left(-0.0316\right) x_{0} + \left|{\tan{\left(\cos{\left(\frac{x_{0}}{0.533} \right)} \right)}}\right| \end{dmath*} \end{minipage} & $10$ & $0.102$ & $0.0161$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

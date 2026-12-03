@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-04T15:50:27+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+Abs(tan(x0*3.2221398))/(-232.8472) + 5.004548
+
+LATEX
+\frac{\left|{\tan{\left(x_{0} \cdot 3.22 \right)}}\right|}{-233.} + 5.00
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.97$ & $1$ & $0.0119$ & $0.0$ \\
+$y = 4.99 - \frac{1}{x_{0}}$ & $4$ & $0.0119$ & $0.000632$ \\
+$y = x_{0} \cdot 0.00246 + 4.79$ & $5$ & $0.0117$ & $0.0139$ \\
+$y = \sin{\left(x_{0} \right)} 0.0403 - -4.98$ & $6$ & $0.0110$ & $0.0627$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 5.03 - \frac{0.00892}{\cos^{2}{\left(\tan{\left(x_{0} \right)} \right)}} \end{dmath*} \end{minipage} & $7$ & $0.00672$ & $0.491$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \frac{\tan{\left(x_{0} \cdot 3.22 \right)}}{-234.} + 5.00 \end{dmath*} \end{minipage} & $8$ & $4.46 \cdot 10^{-5}$ & $5.02$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \frac{\left|{\tan{\left(x_{0} \cdot 3.22 \right)}}\right|}{-233.} + 5.00 \end{dmath*} \end{minipage} & $9$ & $2.95 \cdot 10^{-5}$ & $0.413$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

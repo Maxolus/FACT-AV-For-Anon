@@ -1,0 +1,39 @@
+PROVENANCE
+generated_utc: 2026-09-04T15:26:21+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+cos(cos((x0 - 0.69713795)*87.11035)**2)**8 + 3.9887938
+
+LATEX
+\cos^{8}{\left(\cos^{2}{\left(\left(x_{0} - 0.697\right) 87.1 \right)} \right)} + 3.99
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.45$ & $1$ & $0.247$ & $0.0$ \\
+$y = 4.44 + \frac{1}{x_{0}}$ & $4$ & $0.247$ & $9.01 \cdot 10^{-5}$ \\
+$y = 4.96 + x_{0} \left(-0.00661\right)$ & $5$ & $0.246$ & $0.00520$ \\
+$y = \cos^{2}{\left(x_{0} \cdot 87.1 \right)} + 3.97$ & $6$ & $0.0385$ & $1.86$ \\
+$y = \cos^{4}{\left(x_{0} \cdot 87.1 \right)} + 4.04$ & $7$ & $0.0330$ & $0.153$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\cos^{2}{\left(x_{0} \cdot 87.1 \right)} \right)} + 3.98 \end{dmath*} \end{minipage} & $8$ & $0.0278$ & $0.171$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\tan{\left(\cos^{2}{\left(x_{0} \cdot 87.1 \right)} \right)} \right)} + 3.99 \end{dmath*} \end{minipage} & $9$ & $0.0259$ & $0.0719$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\cos^{2}{\left(\left(x_{0} - 0.697\right) 87.1 \right)} \right)} + 3.99 \end{dmath*} \end{minipage} & $10$ & $0.0208$ & $0.219$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

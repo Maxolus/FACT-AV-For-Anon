@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T20:12:08+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+4.1010594 - cos(log(x0)**4)**2
+
+LATEX
+4.10 - \cos^{2}{\left(\log{\left(x_{0} \right)}^{4} \right)}
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 3.60$ & $1$ & $0.215$ & $0.0$ \\
+$y = 4.04 - \cos^{2}{\left(x_{0} \right)}$ & $4$ & $0.159$ & $0.100$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\cos{\left(x_{0} \right)} \right)} + 2.94 \end{dmath*} \end{minipage} & $5$ & $0.148$ & $0.0734$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 4.10 - \cos^{2}{\left(\log{\left(x_{0} \right)}^{4} \right)} \end{dmath*} \end{minipage} & $6$ & $0.0836$ & $0.570$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{2}{\left(\tan{\left(\cos^{2}{\left(\log{\left(x_{0} \right)}^{4} \right)} \right)} \right)} + 2.97 \end{dmath*} \end{minipage} & $8$ & $0.0716$ & $0.0776$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\cos^{4}{\left(\log{\left(x_{0} \right)}^{4} \right)} \right)} + 2.97 \end{dmath*} \end{minipage} & $9$ & $0.0664$ & $0.0750$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \cos^{8}{\left(\tan{\left(\cos^{4}{\left(\log{\left(x_{0} \right)}^{4} \right)} \right)} \right)} + 2.99 \end{dmath*} \end{minipage} & $10$ & $0.0651$ & $0.0201$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

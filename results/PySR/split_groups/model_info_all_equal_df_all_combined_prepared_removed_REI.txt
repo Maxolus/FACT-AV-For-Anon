@@ -1,0 +1,38 @@
+PROVENANCE
+generated_utc: 2026-09-03T08:36:26+00:00
+pysr_version: 2.2.0
+random_state: 0
+deterministic: True
+parallelism: serial
+niterations: 500
+maxsize: 10
+reproducible: yes
+SYMPY
+x0*0.0036497782 + 3.9155295
+
+LATEX
+x_{0} \cdot 0.00365 + 3.92
+
+LATEX TABLE
+\usepackage{breqn}
+\usepackage{booktabs}
+
+...
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Equation & Complexity & Loss & Score \\
+\midrule
+$y = 4.20$ & $1$ & $0.918$ & $0.0$ \\
+$y = e^{x_{0}^{0.0831}}$ & $4$ & $0.917$ & $5.83 \cdot 10^{-5}$ \\
+$y = x_{0} \cdot 0.00365 + 3.92$ & $5$ & $0.917$ & $0.000278$ \\
+$y = 2.39 \cdot 10^{-5} x_{0}^{2} + 4.05$ & $6$ & $0.917$ & $3.60 \cdot 10^{-7}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = \left(x_{0} - \sin{\left(x_{0} \right)}\right) 0.00380 - -3.90 \end{dmath*} \end{minipage} & $8$ & $0.917$ & $2.11 \cdot 10^{-5}$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = e^{\left|{x_{0} - \frac{1}{\sin{\left(x_{0} \right)}}}\right|^{0.0829}} \end{dmath*} \end{minipage} & $9$ & $0.917$ & $0.000196$ \\
+\begin{minipage}{0.8\linewidth} \vspace{-1em} \begin{dmath*} y = 0.00452 \left|{x_{0} - \frac{1}{\sin{\left(x_{0} \right)}}}\right| - -3.85 \end{dmath*} \end{minipage} & $10$ & $0.917$ & $0.000143$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}
