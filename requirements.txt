@@ -1,25 +1,19 @@
-openpyxl>=3.1.5
-python-dotenv>=1.1.1
-pysr>=2.2.0
-sympy>=1.14.0
-seaborn>=0.13.2
-matplotlib>=3.11.1
-pandas>=3.0.5
-bottleneck>=1.6.0
-scikit-learn>=1.9.0
-shap>=0.52.0
-catboost>=1.2.10
-xgboost>=3.4.1
-lightgbm>=4.7.0
-torch>=2.13.0
-torchmetrics>=1.9.0
-tqdm>=4.70.0
-numpy>=2.5.2
-tabpfn>=8.5.0
-statsmodels>=0.15.0
-scipy>=1.18.1
-dice-ml>=0.12
-# Optional: alibi enables canonical Anchors explanations; otherwise a surrogate
-# decision tree is used as a fallback. ``alibi`` does not build cleanly on all
-# Windows installs, so we keep it as a soft dependency.
-# alibi>=0.9.0
+# ---- Core Python scientific stack ----
+numpy==1.26.4
+opencv-python>=4.8.0
+
+# ---- PyTorch GPU stack (CUDA 11.8; keep PyPI primary via --extra-index-url) ----
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+
+# ---- OpenMMLab stack (install mmcv/mmengine via openmim: `mim install mmengine "mmcv==2.1.0"`) ----
+mmengine>=0.7.4,<1.0.0
+mmcv==2.1.0
+mmsegmentation==1.2.2
+
+# ---- Web interface dependencies ----
+gradio==6.0.2
+pandas==2.3.3
+ftfy==6.2.3

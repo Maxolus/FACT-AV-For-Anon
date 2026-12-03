@@ -136,7 +136,8 @@ def main() -> None:
 
     for idx, (tag, rel_cfg, rel_ckpt) in enumerate(NETWORK_SPECS):
         config_path = str(Path("..") / rel_cfg)
-        ckpt_path = str(Path("..") / rel_ckpt)
+        ckpt_candidate = Path("..") / "ckpts" / Path(rel_ckpt).name
+        ckpt_path = str(ckpt_candidate if ckpt_candidate.exists() else (Path("..") / rel_ckpt))
         output_path = str(output_dir / f"{filename}{tag}.avi")
 
         print(ckpt_path)

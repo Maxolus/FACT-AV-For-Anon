@@ -144,7 +144,7 @@ class SegLocalVisualizer(Visualizer):
                     mask[sem_seg[0] == label, :] = [0, 230, 230]
                 if label == 17 or label == 15 or label == 14 or label == 13:
                     mask[sem_seg[0] == label, :] = [220, 20, 60]
-                if label == 11 or label == 18:
+                if label == 11 or label == 12 or label == 18:
                     mask[sem_seg[0] == label, :] = [0, 0, 142]
             
         """

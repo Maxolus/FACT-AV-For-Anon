@@ -1,4 +1,4 @@
-"""Unit tests guarding the segmentation inference and Gradio web-interface scripts."""
+"""Unit tests guarding the segmentation inference, visualizers, requirements, and Gradio apps."""
 
 from __future__ import annotations
 
@@ -25,9 +25,11 @@ def _load_module_without_mmseg(rel_path: str, module_name: str):
     [
         "InternImage/inference/inference_all.py",
         "InternImage/inference/video_demo.py",
+        "InternImage/visualization/base.py",
         "MM-Segmentation/inference/video_demo.py",
         "MM-Segmentation/inference/video_demo_all_Networks.py",
         "MM-Segmentation/inference/video_inference_parallel.py",
+        "MM-Segmentation/visualization/local_visualizer.py",
         "Webinterface/app-InternImage.py",
         "Webinterface/app-mmsegmentation.py",
     ],
@@ -73,8 +75,22 @@ def test_extract_filename_handles_posix_windows_and_bare_paths():
     assert extract_filename("3Spurig.avi") == "3Spurig"
 
 
-def test_requirements_mm_does_not_reference_missing_subfiles():
-    lines = (REPO_ROOT / "requirements-MM.txt").read_text(encoding="utf-8").splitlines()
-    for line in lines:
-        stripped = line.strip()
-        assert not stripped.startswith("-r "), f"Broken nested requirement: {stripped}"
+def test_requirements_files_are_valid_pip_specs():
+    req_main = (REPO_ROOT / "requirements.txt").read_text(encoding="utf-8")
+    assert "\n--index-url " not in req_main, "Use --extra-index-url so PyPI packages still resolve"
+    assert "--extra-index-url " in req_main
+
+    for fn in ("requirements.txt", "requirements-MM.txt", "requirements-InternImage.txt"):
+        for line in (REPO_ROOT / fn).read_text(encoding="utf-8").splitlines():
+            stripped = line.strip()
+            assert not stripped.startswith("-r "), f"{fn}: broken nested requirement {stripped}"
+            assert "=pypi_0" not in stripped, f"{fn}: raw conda export token in {stripped}"
+
+
+def test_visualizers_color_rider_class_12():
+    for rel_path in (
+        "MM-Segmentation/visualization/local_visualizer.py",
+        "InternImage/visualization/base.py",
+    ):
+        text = (REPO_ROOT / rel_path).read_text(encoding="utf-8")
+        assert "label == 11 or label == 12 or label == 18" in text

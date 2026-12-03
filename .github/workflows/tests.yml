@@ -10,87 +10,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  lint:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.13"
-      - name: Install ruff
-        run: pip install ruff==0.15.13
-      - name: Lint
-        run: ruff check --output-format=github .
-      - name: Check formatting
-        run: ruff format --check --diff .
-
-  pytest:
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        python-version: ["3.12", "3.13", "3.14"]
-    steps:
-      - uses: actions/checkout@v6
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: ${{ matrix.python-version }}
-          cache: "pip"
-          cache-dependency-path: |
-            requirements.txt
-            requirements-dev.txt
-
-      - name: Install dependencies
+          python-version: "3.12"
+      - name: Install ruff and pytest
+        run: pip install ruff pytest
+      - name: Lint and format check
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install -r requirements-dev.txt
-
-      - name: Run tests (excluding the PySR/Julia guard tests)
-        run: pytest --ignore=tests/test_pysr_api_compat.py --cov --cov-report=term-missing
-
-  pysr-api:
-    runs-on: ubuntu-latest
-    env:
-      PYTHON_JULIACALL_HANDLE_SIGNALS: "yes"
-    steps:
-      - uses: actions/checkout@v6
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.13"
-          cache: "pip"
-          cache-dependency-path: requirements.txt
-
-      - name: Cache the Julia depot
-        uses: actions/cache@v5
-        with:
-          path: ~/.julia
-          key: julia-${{ runner.os }}-${{ hashFiles('requirements.txt', 'juliapkg.json') }}
-
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install -r requirements-dev.txt
-
-      - name: Run the PySR API guard tests
-        run: pytest tests/test_pysr_api_compat.py -v
-
-  lockfile:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.13"
-          cache: "pip"
-          cache-dependency-path: requirements.lock
-      - name: Install the pinned environment
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.lock
-          pip install -r requirements-dev.txt
-      - name: Run tests
-        run: pytest --ignore=tests/test_pysr_api_compat.py
+          ruff check --output-format=github .
+          ruff format --check --diff .
+      - name: Run technical setup unit tests
+        run: pytest -v

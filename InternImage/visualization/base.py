@@ -278,7 +278,7 @@ class BaseSegmentor(BaseModule, metaclass=ABCMeta):
                     color_seg[seg == label, :] = [0, 230, 230]
                 if label == 17 or label == 15 or label == 14 or label == 13:
                     color_seg[seg == label, :] = [220, 20, 60]
-                if label == 11 or label == 18:
+                if label == 11 or label == 12 or label == 18:
                     color_seg[seg == label, :] = [0, 0, 142]
             #color_seg[seg == label, :] = color
         # convert to BGR
